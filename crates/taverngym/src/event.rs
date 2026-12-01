@@ -92,6 +92,14 @@ pub enum Event {
         /// Damage the shield prevented when this hit broke it.
         amount: i32,
     },
+    /// A Divine Shield prevented damage. Emitted for every blocked hit, including the hit that
+    /// broke the shield; `ShieldLost` remains the "shield just broke" event for older listeners.
+    ShieldPrevented {
+        side: Side,
+        eid: EntityId,
+        /// Damage this hit would have dealt.
+        amount: i32,
+    },
     Died {
         side: Side,
         eid: EntityId,
@@ -211,6 +219,7 @@ pub mod ev {
     pub const ATTACK_DONE: u32 = 1 << 24;
     pub const KEYWORD_GAINED: u32 = 1 << 25;
     pub const SUMMON_OVERFLOW: u32 = 1 << 26;
+    pub const SHIELD_PREVENTED: u32 = 1 << 27;
 }
 
 impl Event {
@@ -227,6 +236,7 @@ impl Event {
             Event::Attacks { .. } => ev::ATTACKS,
             Event::Damaged { .. } => ev::DAMAGED,
             Event::ShieldLost { .. } => ev::SHIELD_LOST,
+            Event::ShieldPrevented { .. } => ev::SHIELD_PREVENTED,
             Event::Died { .. } => ev::DIED,
             Event::Killed { .. } => ev::KILLED,
             Event::Reborn { .. } => ev::REBORN,
@@ -260,6 +270,7 @@ impl Event {
             | Event::Attacks { side, .. }
             | Event::Damaged { side, .. }
             | Event::ShieldLost { side, .. }
+            | Event::ShieldPrevented { side, .. }
             | Event::Died { side, .. }
             | Event::Killed { side, .. }
             | Event::Reborn { side, .. }

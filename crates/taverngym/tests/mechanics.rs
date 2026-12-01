@@ -15704,19 +15704,85 @@ fn tw372_cleanup_bot_copies_stats_and_extra_keywords() {
 }
 
 #[test]
+fn tw372_cleanup_bot_golden_gets_two_satellites() {
+    let mut g = game(9638);
+    g.players[0].hand.clear();
+    set_board(&mut g, 0, &["BG37_TW_S026_G"]);
+    let sold = g.players[0].board[0].eid;
+    g.with_recruit(0, |c| {
+        c.give_kw(sold, Kw::TAUNT);
+        if let Some(m) = c.minion_mut(sold) {
+            m.add_stats(4, 4);
+        }
+        c.sell_minion(0, 0);
+    });
+    let sats: Vec<_> = g.players[0]
+        .hand
+        .iter()
+        .filter_map(|h| h.item.as_minion())
+        .filter(|m| db().get(m.card).id == "BG31_171t")
+        .collect();
+    assert_eq!(sats.len(), 2, "golden gets two Satellites");
+    for sat in sats {
+        assert_eq!(
+            (sat.atk, sat.max_hp),
+            (base("BG37_TW_S026_G").0 + 4, base("BG37_TW_S026_G").1 + 4)
+        );
+        assert!(sat.kw.has(Kw::TAUNT));
+    }
+}
+
+#[test]
 fn tw372_shining_guardian_turns_shield_damage_into_attack() {
     let mut g = game(9630);
     set_board(&mut g, 0, &["BG37_TW_L017"]);
     let eid = g.players[0].board[0].eid;
     let atk = g.players[0].board[0].atk;
     g.with_recruit(0, |c| {
-        c.emit(Event::ShieldLost {
-            side: 0,
-            eid,
-            amount: 5,
-        })
+        c.give_kw(eid, Kw::DIVINE_SHIELD);
+        if let Some(m) = c.minion_mut(eid) {
+            m.shield_max = 1;
+            m.shield_hits = 1;
+        }
+        c.damage(0, eid, 5);
     });
     assert_eq!(g.players[0].board[0].atk, atk + 5);
+}
+
+#[test]
+fn tw372_shining_guardian_golden_doubles_prevented_damage() {
+    let mut g = game(9639);
+    set_board(&mut g, 0, &["BG37_TW_L017_G"]);
+    let eid = g.players[0].board[0].eid;
+    let atk = g.players[0].board[0].atk;
+    g.with_recruit(0, |c| {
+        c.give_kw(eid, Kw::DIVINE_SHIELD);
+        if let Some(m) = c.minion_mut(eid) {
+            m.shield_max = 1;
+            m.shield_hits = 1;
+        }
+        c.damage(0, eid, 5);
+    });
+    assert_eq!(g.players[0].board[0].atk, atk + 10);
+}
+
+#[test]
+fn tw372_shining_guardian_counts_every_hit_of_a_multi_hit_shield() {
+    let mut g = game(9640);
+    set_board(&mut g, 0, &["BG37_TW_L017"]);
+    let eid = g.players[0].board[0].eid;
+    let atk = g.players[0].board[0].atk;
+    g.with_recruit(0, |c| {
+        c.give_kw(eid, Kw::DIVINE_SHIELD);
+        if let Some(m) = c.minion_mut(eid) {
+            m.shield_max = 3;
+            m.shield_hits = 3;
+        }
+        for _ in 0..3 {
+            c.damage(0, eid, 2);
+        }
+    });
+    assert_eq!(g.players[0].board[0].atk, atk + 6);
 }
 
 #[test]
@@ -15766,6 +15832,63 @@ fn tw372_twilight_interceptor_gets_and_triggers_a_chromadrake() {
         .iter()
         .find(|h| db().get(h.item.card()).id.starts_with("BG34_63"));
     assert!(drake.is_some(), "no Chromadrake in hand");
+}
+
+#[test]
+fn tw372_twilight_interceptor_triggers_battlecry_with_full_board() {
+    let mut g = game(9636);
+    g.players[0].hand.clear();
+    set_board(
+        &mut g,
+        0,
+        &[
+            "BG37_TW_S035",
+            "BG20_206",
+            "BG20_206",
+            "BG20_206",
+            "BG20_206",
+            "BG20_206",
+            "BG20_206",
+        ],
+    );
+    let before = g.players[0].stats.battlecries_triggered;
+    g.with_recruit(0, |c| {
+        c.run_board_hook(0, |s| s.end_of_turn, 1, "test");
+    });
+    assert_eq!(
+        g.players[0].stats.battlecries_triggered,
+        before + 1,
+        "Battlecry must still trigger on a full board"
+    );
+    assert!(
+        g.players[0]
+            .hand
+            .iter()
+            .any(|h| db().get(h.item.card()).id.starts_with("BG34_63")),
+        "no Chromadrake in hand"
+    );
+}
+
+#[test]
+fn tw372_twilight_interceptor_golden_gets_two_drakes_and_two_battlecries() {
+    let mut g = game(9637);
+    g.players[0].hand.clear();
+    set_board(&mut g, 0, &["BG37_TW_S035_G"]);
+    let before = g.players[0].stats.battlecries_triggered;
+    g.with_recruit(0, |c| {
+        c.run_board_hook(0, |s| s.end_of_turn, 1, "test");
+    });
+    assert_eq!(
+        g.players[0].stats.battlecries_triggered,
+        before + 2,
+        "golden triggers two Battlecries"
+    );
+    let drakes = g.players[0]
+        .hand
+        .iter()
+        .filter(|h| db().get(h.item.card()).id.starts_with("BG34_63"))
+        .count();
+    assert_eq!(drakes, 2, "golden gets two Chromadrakes");
 }
 
 #[test]

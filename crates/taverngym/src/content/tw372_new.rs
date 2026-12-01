@@ -80,17 +80,20 @@ fn holmes_guess(c: &mut Ctx, me: Me, _: EntityId) {
 }
 
 /// Timewarped Clean-up Bot: get a Magnetic Satellite with the sold minion's stats and extra
-/// keywords (`Ctx::last_sold` is the snapshot taken before the `on_sell` callbacks).
+/// keywords (`Ctx::last_sold` is the snapshot taken before the `on_sell` callbacks). Golden gets
+/// two Satellites, each with the full copied stats.
 fn cleanup_bot(c: &mut Ctx, me: Me) {
     let Some((a, h, extra)) = c.last_sold else {
         return;
     };
-    let mut sat = c.new_minion(me.side, cid("BG31_171t"));
-    sat.set_stats(a, h);
-    if extra.0 != 0 {
-        sat.give(extra);
+    for _ in 0..me.g() {
+        let mut sat = c.new_minion(me.side, cid("BG31_171t"));
+        sat.set_stats(a, h);
+        if extra.0 != 0 {
+            sat.give(extra);
+        }
+        c.add_to_hand(me.side, Item::Minion(sat));
     }
-    c.add_to_hand(me.side, Item::Minion(sat));
 }
 
 /// Timewarped Reflection Engineer: after you cast a Tavern spell on a friendly minion, this casts
@@ -134,16 +137,17 @@ fn reflection_engineer(c: &mut Ctx, me: Me, e: &Event) {
 }
 
 /// Timewarped Shining Guardian: after a friendly Divine Shield prevents damage, gain that much
-/// Attack.
+/// Attack. Golden gains twice the prevented amount. A multi-hit shield emits one event per hit,
+/// so every prevented hit counts (not just the hit that finally breaks the shield).
 fn shining_guardian(c: &mut Ctx, me: Me, e: &Event) {
-    let Event::ShieldLost { side, amount, .. } = e else {
+    let Event::ShieldPrevented { side, amount, .. } = e else {
         return;
     };
     if *side != me.side {
         return;
     }
     if let Some(m) = c.minion_mut(me.eid) {
-        m.add_stats(*amount, 0);
+        m.add_stats(amount.saturating_mul(me.g()), 0);
     }
 }
 
@@ -172,23 +176,17 @@ const CHROMADRAKES: [&str; 5] = [
     "BG34_638t",
 ];
 
-/// Timewarped Twilight Interceptor: get a random Chromadrake and trigger its Battlecry. With a
-/// full board the card is only added to the hand (there is nowhere to run the Battlecry).
+/// Timewarped Twilight Interceptor: get a random Chromadrake and trigger its Battlecry. The
+/// drake is "got" (goes to hand), not summoned; all five Chromadrake Battlecries are
+/// non-targeted, so they can resolve even when the board is full. Golden gets two drakes and
+/// triggers both Battlecries.
 fn twilight_interceptor(c: &mut Ctx, me: Me) {
-    let card = cid(c.g.rng.pick(&CHROMADRAKES).unwrap());
-    let mut m = c.new_minion(me.side, card);
-    if c.board_full(me.side) {
+    for _ in 0..me.g() {
+        let card = cid(c.g.rng.pick(&CHROMADRAKES).unwrap());
+        let m = c.new_minion(me.side, card);
+        let eid = m.eid;
         c.add_to_hand(me.side, Item::Minion(m));
-        return;
-    }
-    let eid = m.eid;
-    let pos = c.boards[me.side].len();
-    m.eid = eid;
-    c.summon(me.side, pos, m);
-    c.trigger_battlecry(me.side, eid, 0, 0);
-    if let Some((s, i)) = c.locate(eid) {
-        let m = c.boards[s].remove(i);
-        c.add_to_hand(me.side, Item::Minion(m));
+        c.trigger_battlecry_part(me.side, eid, card, 0, 0, 1);
     }
 }
 
@@ -1656,7 +1654,7 @@ pub fn scripts() -> Vec<(&'static str, Script)> {
             "BG37_TW_L017",
             Script {
                 on_event: Some(shining_guardian),
-                listens: ev::SHIELD_LOST,
+                listens: ev::SHIELD_PREVENTED,
                 ..E
             },
         ),

@@ -703,6 +703,7 @@ impl Ctx<'_> {
             .chain(m.attached.iter().copied())
             .collect();
         let printed = db().get(m.normal_card()).kw;
+        let prev_sold = self.last_sold.take();
         self.last_sold = Some((m.atk, m.max_hp, crate::types::Kw(m.kw.0 & !printed.0)));
         for c in cards {
             if let Some(fx) = script(c).and_then(|s| s.on_sell) {
@@ -725,7 +726,7 @@ impl Ctx<'_> {
                 self.src = prev_src;
             }
         }
-        self.last_sold = None;
+        self.last_sold = prev_sold;
         self.pass_hats(side, m.eid);
         self.emit(Event::Sold {
             side,

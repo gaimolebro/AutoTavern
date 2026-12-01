@@ -1825,8 +1825,16 @@ impl<'g> Ctx<'g> {
         }
         if m.has(Kw::DIVINE_SHIELD) {
             m.shield_hits = m.shield_hits.saturating_sub(1);
-            if m.shield_hits == 0 {
+            let broke = m.shield_hits == 0;
+            if broke {
                 m.remove(Kw::DIVINE_SHIELD);
+            }
+            self.emit(Event::ShieldPrevented {
+                side,
+                eid: target,
+                amount,
+            });
+            if broke {
                 self.emit(Event::ShieldLost {
                     side,
                     eid: target,
