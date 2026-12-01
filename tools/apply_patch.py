@@ -43,7 +43,7 @@ def load():
 def save(db):
     db["meta"]["count"] = len(db["cards"])
     CARDS.write_text(
-        json.dumps(db, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
+        json.dumps(db, ensure_ascii=False, indent=1), encoding="utf-8"
     )
 
 

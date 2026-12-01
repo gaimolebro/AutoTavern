@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """37.2 数据层验收：新卡是否入库 / 是否入池 / 金色配对是否成立 / 两种 ContentMode 下的池子规模。"""
-import json, collections
+import json, collections, sys
 import taverngym as t
 
 def load():
@@ -8,7 +8,7 @@ def load():
 
 TOKENS = {"P372_M38t", "P372_M61t", "P372_M62t"}
 
-def report(tag):
+def report(tag) -> int:
     cards = load()
     by_id = {c["id"]: c for c in cards}
     p372 = [c for c in cards if c["id"].startswith("P372_")]
@@ -38,8 +38,17 @@ def report(tag):
     print("新随从种族分布", dict(race))
     print("示例:", [(c["name_zh"], c["tier"], c["atk"], c["hp"], c["races"], c["in_pool"], c["scripted"]) for c in mins[:4]])
     print("法术示例:", [(s["name_zh"], s["tier"], s["cost"], s["in_pool"]) for s in spells[:4]])
-    return cards
+    if not mins:
+        print("FAIL: 没有任何 P372 普通随从")
+        return 1
+    if bad_golden or not_pool:
+        print(f"FAIL: 金色配对异常 {len(bad_golden)}，未入池 {len(not_pool)}")
+        return 1
+    if no_race:
+        print(f"WARN: 有 {len(no_race)} 张普通随从没有种族（中立随从允许）：{no_race}")
+    print("PASS: 金色配对、入池检查全部通过")
+    return 0
 
 print(t.version(), "server_rules", t.server_rules_version(), "game", t.game_version())
 cfg = json.loads(t.default_config_json())
-report("content_mode=" + str(cfg.get("content_mode", "?")) + " 默认配置")
+raise SystemExit(report("content_mode=" + str(cfg.get("content_mode", "?")) + " 默认配置"))

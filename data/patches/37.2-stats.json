@@ -39,7 +39,8 @@
    "name_zh": "虚空幼龙",
    "atk": 4,
    "hp": 12,
-   "text_zh": "在你的回合结束时，使你的龙获得+2/+2并提升此效果。"
+   "text_zh": "在你的回合结束时，使你的龙获得+2/+2并提升此效果。",
+   "text_zh_gold": "在你的回合结束时，使你的龙获得+4/+4并提升此效果。"
   },
   {
    "name_zh": "生火专家",
@@ -108,7 +109,10 @@
    "name_zh": "深潜巨兽",
    "atk": 3,
    "hp": 8,
-   "text_zh": "每当你召唤野兽时，使其获得+2攻击力并永久提升此效果。"
+   "text": "Whenever you summon a Beast, give it +2 Attack and improve this permanently.",
+   "text_gold": "Whenever you summon a Beast, give it +4 Attack and improve this permanently.",
+   "text_zh": "每当你召唤野兽时，使其获得+2攻击力并永久提升此效果。",
+   "text_zh_gold": "每当你召唤野兽时，使其获得+4攻击力并永久提升此效果。"
   },
   {
    "name_zh": "巨狼戈德林",

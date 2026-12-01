@@ -80,8 +80,20 @@ def main() -> int:
                 c["atk"] = u["atk"] * mult
             if "hp" in u:
                 c["hp"] = u["hp"] * mult
+            if "text" in u:
+                if c.get("normal"):
+                    if "text_gold" in u:
+                        c["text"] = u["text_gold"]
+                else:
+                    c["text"] = u["text"]
             if "text_zh" in u:
-                c["text_zh"] = u["text_zh"]
+                if c.get("normal"):
+                    # 金色文本里的数值通常要翻倍，不能直接套普通版文案；
+                    # 只有补丁显式给出 text_zh_gold 时才改金卡。
+                    if "text_zh_gold" in u:
+                        c["text_zh"] = u["text_zh_gold"]
+                else:
+                    c["text_zh"] = u["text_zh"]
         changed += 1
 
     print(f"补丁 {patch['meta']['patch']}：命中 {changed}/{len(patch['updates'])} 张")
@@ -97,7 +109,7 @@ def main() -> int:
         return 2
 
     shutil.copyfile(CARDS, BACKUP)
-    CARDS.write_text(json.dumps(db, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    CARDS.write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"已写入 {CARDS}")
     return 0
 
