@@ -14,6 +14,17 @@ fn other_dragons(c: &mut Ctx, me: Me, a: i32, h: i32) {
 
 pub fn scripts() -> Vec<(&'static str, Script)> {
     vec![
+        // Emerald Proto-Whelp (37.2 returning, 0/3): end of turn +1/+1 (+2/+2 golden).
+        (
+            "BG28_590",
+            Script {
+                end_of_turn: Some(|c, me| {
+                    let n = me.g();
+                    c.buff(me.eid, n, n);
+                }),
+                ..E
+            },
+        ),
         // Blue Chromadrake: Battlecry: get a random 2-Cost Tavern spell (2).
         (
             "BG34_634t",

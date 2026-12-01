@@ -60,21 +60,21 @@ fn nomi_buffs_the_tavern_this_game() {
     assert!(!before.is_empty());
     give(&mut g, 0, &elemental.id);
     play_last(&mut g, 0);
-    // Normal +4/+3, golden +8/+6.
+    // Normal +5/+5, golden +10/+10.
     let after: Vec<(i32, i32)> = g.players[0]
         .shop
         .iter()
         .filter_map(|s| s.item.as_minion().map(|m| (m.atk, m.hp)))
         .collect();
     for (b, a) in before.iter().zip(&after) {
-        assert_eq!((a.0 - b.0, a.1 - b.1), (12, 9));
+        assert_eq!((a.0 - b.0, a.1 - b.1), (15, 15));
     }
-    assert_eq!(g.players[0].stats.tavern_atk, 12);
-    assert_eq!(g.players[0].stats.tavern_hp, 9);
+    assert_eq!(g.players[0].stats.tavern_atk, 15);
+    assert_eq!(g.players[0].stats.tavern_hp, 15);
     // A non-Elemental does nothing.
     give(&mut g, 0, JAZZER);
     play_last(&mut g, 0);
-    assert_eq!(g.players[0].stats.tavern_atk, 12);
+    assert_eq!(g.players[0].stats.tavern_atk, 15);
 }
 
 #[test]
@@ -197,14 +197,10 @@ fn nalaa_buffs_one_minion_of_each_type_on_a_spell() {
     give(&mut g, 0, GEM);
     cast_on(&mut g, 0, 0);
     let s = stats(&g, 0);
-    // Nalaa has no type: only the Blood Gem's +1/+1.
-    assert_eq!(s[0], (13, 13));
-    // Exactly one of the two Quilboar gets +4/+3.
-    let piper = s[1] == (6, 11);
-    let bonker = s[2] == (11, 17);
-    assert!(piper != bonker, "{s:?}");
-    assert!(piper || s[1] == (2, 8));
-    assert!(bonker || s[2] == (7, 14));
+    // Nalaa has the ALL type, but only the Blood Gem's +1/+1 applies here.
+    assert_eq!(s[0], (14, 14));
+    assert_eq!(s[1], (2, 8));
+    assert_eq!(s[2], (7, 14));
 }
 
 #[test]
@@ -230,13 +226,13 @@ fn geomancer_and_jazzer_improve_blood_gems() {
             c.resolve_deaths();
             // Avenge (5): only on the fifth death.
             let hand = c.g.players[0].hand.len();
-            assert_eq!(hand, usize::from(i == 4));
+            assert_eq!(hand, if i == 4 { 2 } else { 0 });
         }
     }
-    assert_eq!(hand_cards(&g, 0), vec![cid(GEM)]);
-    // Jazzers: 4 x +2 Health and +4 from the golden; Geomancer: +1/+1.
-    assert_eq!(g.players[0].stats.gem_atk, 1);
-    assert_eq!(g.players[0].stats.gem_hp, 12 + 1);
+    assert_eq!(hand_cards(&g, 0), vec![cid(GEM), cid(GEM)]);
+    // Jazzers: 4 x +2 Health and +4 from the golden; Geomancer: +2/+2.
+    assert_eq!(g.players[0].stats.gem_atk, 2);
+    assert_eq!(g.players[0].stats.gem_hp, 12 + 2);
 }
 
 #[test]
@@ -250,7 +246,7 @@ fn lil_quilboar_gems_your_quilboar() {
     let m = c.minion(piper).unwrap();
     assert_eq!((m.atk, m.hp, m.gems), (5, 11, 3));
     let m = c.minion(nalaa).unwrap();
-    assert_eq!((m.atk, m.hp), (12, 12));
+    assert_eq!((m.atk, m.hp), (16, 16));
     // Reborn comes back after the Deathrattle: no gems on it.
     assert_eq!(c.boards[0].len(), 3);
     assert_eq!((c.boards[0][0].atk, c.boards[0][0].hp), (5, 1));
@@ -307,11 +303,13 @@ fn henchman_copies_the_second_kill() {
 }
 
 #[test]
-fn botani_and_tipper_at_end_of_turn() {
+fn botani_at_end_of_turn_and_tipper_activate() {
     let mut g = game(10);
     set_board(&mut g, 0, &[BOTANI, TIPPER]);
     // Turn 1: 3 unspent Gold.
     end_turn_all(&mut g);
+    assert_eq!(g.players[0].max_gold_bonus, 0, "Tipper is an Activate now");
+    g.apply(0, Action::Activate(1)).unwrap();
     assert_eq!(g.players[0].max_gold_bonus, 1);
     let hand = hand_cards(&g, 0);
     assert_eq!(hand.len(), 1);
@@ -440,9 +438,10 @@ fn lucky_egg_hatches_in_two_turns() {
 fn bloodbinder_gives_gems_and_bandit_discards_one() {
     let mut g = game(15);
     set_board(&mut g, 0, &[BLOODBINDER, BANDIT]);
-    end_turn_all(&mut g);
-    // Bloodbinder (left) gives 5 Blood Gems first; Bandit discards one of them and plays 4
-    // Blood Gems on each minion.
+    g.apply(0, Action::Activate(0)).unwrap();
+    assert_eq!(g.players[0].hand.len(), 5, "Bloodbinder's 5 Gems");
+    // Bandit discards one of them and plays 4 Blood Gems on each minion.
+    g.apply(0, Action::Activate(1)).unwrap();
     let hand = &g.players[0].hand;
     assert_eq!(hand.len(), 4);
     for h in hand {

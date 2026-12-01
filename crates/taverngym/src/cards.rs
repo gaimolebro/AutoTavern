@@ -66,20 +66,22 @@ impl CardId {
     /// a trinket the player already owns. It has the same card data and script (`db().get`
     /// and `script` ignore the mark) but is a different key for per-card counters.
     pub const COPY: u16 = 0x8000;
-    /// The table has fewer than 4096 definitions. Four high bits distinguish up to
-    /// sixteen owned instances (Eclipse, Souvenir Stand, Cubes), without changing
-    /// the historic first-copy bit or any unmarked card index.
-    pub const INSTANCE_MASK: u16 = 0xf000;
+    /// The table has fewer than 8192 definitions (a card table of about 4100 entries with
+    /// every season adding ~150 and the old cards kept). Three high bits distinguish up to
+    /// eight owned instances (Eclipse, Souvenir Stand, Cubes); the historic first-copy bit
+    /// (`COPY`, bit 15) is still the "second instance" mark, so unmarked indices are
+    /// unchanged for the first 4096 cards.
+    pub const INSTANCE_MASK: u16 = 0xe000;
     pub const BASE_MASK: u16 = !Self::INSTANCE_MASK;
-    pub const INSTANCES: u16 = 16;
+    pub const INSTANCES: u16 = 8;
     pub fn instance(self, ordinal: u16) -> CardId {
         assert!(ordinal < Self::INSTANCES);
-        let mark = (ordinal >> 1) | ((ordinal & 1) << 3);
-        CardId(self.base().0 | (mark << 12))
+        let mark = ((ordinal & 1) << 2) | (ordinal >> 1);
+        CardId(self.base().0 | (mark << 13))
     }
     pub fn instance_ordinal(self) -> u16 {
-        let mark = self.0 >> 12;
-        ((mark & 7) << 1) | (mark >> 3)
+        let mark = self.0 >> 13;
+        ((mark & 3) << 1) | (mark >> 2)
     }
     pub fn copy(self) -> CardId {
         CardId(self.0 | Self::COPY)
@@ -167,6 +169,8 @@ pub struct CardDef {
     pub hp: i32,
     pub armor: i32,
     pub cost: i32,
+    /// Fixed Tavern buy price for this minion (not its Hearthstone mana cost).
+    pub shop_price: Option<i32>,
     pub races: Races,
     /// Associated minion types (trinket offers; bundle `lobby_or_offer_association`).
     pub assoc: Races,
@@ -180,6 +184,10 @@ pub struct CardDef {
     pub pools: Pools,
     pub text: String,
     pub text_zh: String,
+    /// Card shipped in the data layer without a script (new-season import): its body must
+    /// not be treated as vanilla, so `script::implemented` returns false even when `text`
+    /// is empty or looks keyword-only.
+    pub unimplemented: bool,
     /// Raw client IS_BACON_POOL_MINION value (0 = absent).
     pub pool_tag: u8,
     /// Explicitly reachable from current pool roots (tokens, generated cards...).
@@ -240,6 +248,8 @@ struct RawCard {
     hp: i32,
     armor: i32,
     cost: i32,
+    #[serde(default)]
+    shop_price: Option<i32>,
     races: Vec<String>,
     #[serde(default)]
     assoc: Vec<String>,
@@ -252,6 +262,8 @@ struct RawCard {
     text: String,
     #[serde(default)]
     text_zh: String,
+    #[serde(default)]
+    unimplemented: bool,
     #[serde(default)]
     pool_tag: u8,
     #[serde(default)]
@@ -351,6 +363,7 @@ impl CardDb {
                     hp: c.hp,
                     armor: c.armor,
                     cost: c.cost,
+                    shop_price: c.shop_price,
                     races,
                     assoc,
                     lobby_req: c
@@ -371,6 +384,7 @@ impl CardDb {
                     },
                     text: c.text.clone(),
                     text_zh: c.text_zh.clone(),
+                    unimplemented: c.unimplemented,
                     pool_tag: c.pool_tag,
                     reachable: c.reachable,
                     hero_power: lookup(&c.hero_power),
@@ -469,8 +483,8 @@ mod tests {
     fn pool_counts_match_current_ruleset() {
         let d = db();
         assert_eq!(d.iter().filter(|c| c.pools.minion).count(), 245);
-        assert_eq!(d.iter().filter(|c| c.pools.hero).count(), 116);
-        assert_eq!(d.iter().filter(|c| c.pools.spell).count(), 70);
+        assert_eq!(d.iter().filter(|c| c.pools.hero).count(), 118);
+        assert_eq!(d.iter().filter(|c| c.pools.spell).count(), 72);
         assert_eq!(d.iter().filter(|c| c.pools.trinket).count(), 234);
     }
 

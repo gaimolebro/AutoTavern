@@ -122,6 +122,9 @@ pub struct Minion {
     /// Deathrattles gained from other cards (Fish of N'Zoth); only their Deathrattle runs.
     #[serde(default)]
     pub gained_dr: Vec<CardId>,
+    /// M09: Deathrattles copied until the owner's next turn (cleared by `expire_temp`).
+    #[serde(default)]
+    pub temp_dr: Vec<CardId>,
     /// Stat change history for debugging / the UI (empty unless logging).
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     pub mods: Vec<StatMod>,
@@ -178,6 +181,7 @@ impl Minion {
             cycle: 0,
             cycle_turn: 0,
             gained_dr: Vec::new(),
+            temp_dr: Vec::new(),
             mods: Vec::new(),
         }
     }
@@ -444,6 +448,14 @@ pub struct HandCard {
     /// Tier (Faelin).
     #[serde(default)]
     pub held_gold: i32,
+    /// M52 Slippery: this spell gives an extra +a/+h when it resolves.
+    #[serde(default)]
+    pub spell_atk_bonus: i32,
+    #[serde(default)]
+    pub spell_hp_bonus: i32,
+    /// A card that improves each turn in hand (Timewarped Piggy Bank): its current value.
+    #[serde(default)]
+    pub upgrade: i32,
 }
 
 /// The most Secrets a player can have in play (a rule of the game; the observation has a
@@ -496,11 +508,16 @@ pub struct ShopSlot {
 
 impl ShopSlot {
     pub fn new(sid: EntityId, item: Item) -> ShopSlot {
+        // A card's explicit Tavern price override (廉价船员: 本随从消耗 (2) 枚铸币).
+        let price = match &item {
+            Item::Minion(m) => db().get(m.card).shop_price,
+            _ => None,
+        };
         ShopSlot {
             sid,
             item,
             frozen: false,
-            price: None,
+            price,
             kept: false,
             filled: false,
         }
@@ -523,8 +540,14 @@ pub struct PlayerStats {
     pub elementals_played: i32,
     pub cards_played: i32,
     pub cards_discarded: i32,
+    /// How many Growing Oozes have improved the discard buff this game (37.2).
+    #[serde(default)]
+    pub growing_ooze_extra: i32,
     pub golden_played: i32,
     pub minions_bought: i32,
+    /// Minions bought this turn (Vash'j? no: 梵妮莎's Hero Power reads it).
+    #[serde(default)]
+    pub minions_bought_turn: i32,
     pub cards_bought: i32,
     pub minions_sold: i32,
     pub gold_spent_total: i32,
@@ -536,6 +559,17 @@ pub struct PlayerStats {
     /// (the bonus's Health part).
     #[serde(default)]
     pub undead_hp: i32,
+    /// "Your Beasts have +X/+X this game, wherever they are" (37.2 M17).
+    #[serde(default)]
+    pub beast_atk: i32,
+    #[serde(default)]
+    pub beast_hp: i32,
+    /// Damage your hero has taken this game (37.2 M40).
+    #[serde(default)]
+    pub hero_damage_taken: i32,
+    /// Ancestral Automatons summoned this game (BG_TTN_401; counts the instance itself).
+    #[serde(default)]
+    pub automata_summed: i32,
     pub beetle_atk: i32,
     pub beetle_hp: i32,
     pub eternal_knight_deaths: i32,
@@ -578,6 +612,11 @@ pub struct PlayerStats {
     pub tavern_hp: i32,
     pub tavern_elemental_atk: i32,
     pub tavern_elemental_hp: i32,
+    /// "Minions in the Tavern from Tier 3 and below have +a/+h this game."
+    #[serde(default)]
+    pub tavern_low_atk: i32,
+    #[serde(default)]
+    pub tavern_low_hp: i32,
     /// "Minions of <type> in the Tavern have +a/+h this game": (types mask, a, h).
     #[serde(default)]
     pub tavern_race: Vec<(u16, i32, i32)>,
@@ -616,6 +655,15 @@ pub struct PlayerStats {
     /// Cards played this turn (reset at turn start).
     pub cards_played_turn: i32,
     pub minions_played_turn: i32,
+    /// Minions played since the last Crocolisk Gardener reward (37.2).
+    #[serde(default)]
+    pub minions_since_spell_reward: i32,
+    /// Battlecry minions in the Tavern cost 1 less, until the next one is bought (37.2).
+    #[serde(default)]
+    pub battlecry_discount: i32,
+    /// Dragonstorm stacks: your Dragons gain +2/+2 at end of turn, per stack (37.2).
+    #[serde(default)]
+    pub dragon_storm: i32,
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize, PartialEq)]
@@ -890,6 +938,9 @@ pub struct Player {
     pub hand: Vec<HandCard>,
     pub shop: Vec<ShopSlot>,
     pub free_refreshes: i32,
+    /// Turn in which Refreshes are "helpful" (Timewarped Wisdomball); 0 = never.
+    #[serde(default)]
+    pub helpful_turn: u32,
     pub trinkets: Vec<CardId>,
     pub dark_gift_uses: u32,
     pub dark_gift_used_turn: bool,
@@ -1092,6 +1143,7 @@ impl Player {
             hand: Vec::new(),
             shop: Vec::new(),
             free_refreshes: 0,
+            helpful_turn: 0,
             trinkets: Vec::new(),
             dark_gift_uses: 0,
             dark_gift_used_turn: false,

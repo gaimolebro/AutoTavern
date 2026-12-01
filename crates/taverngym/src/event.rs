@@ -30,6 +30,11 @@ pub enum Event {
         side: Side,
         eid: EntityId,
     },
+    /// A summon was attempted while the board was full (M46).
+    SummonOverflow {
+        side: Side,
+        card: CardId,
+    },
     /// A card was bought from the tavern.
     Bought {
         side: Side,
@@ -84,6 +89,8 @@ pub enum Event {
     ShieldLost {
         side: Side,
         eid: EntityId,
+        /// Damage the shield prevented when this hit broke it.
+        amount: i32,
     },
     Died {
         side: Side,
@@ -167,6 +174,12 @@ pub enum Event {
         card: CardId,
         eid: EntityId,
     },
+    /// A minion gained keywords it did not have (permanent or until next turn).
+    KeywordGained {
+        side: Side,
+        eid: EntityId,
+        kw: Kw,
+    },
 }
 
 /// Bit per event kind; scripts declare which kinds they listen to.
@@ -196,6 +209,8 @@ pub mod ev {
     pub const CONSUMED: u32 = 1 << 22;
     pub const DISCOVERED: u32 = 1 << 23;
     pub const ATTACK_DONE: u32 = 1 << 24;
+    pub const KEYWORD_GAINED: u32 = 1 << 25;
+    pub const SUMMON_OVERFLOW: u32 = 1 << 26;
 }
 
 impl Event {
@@ -203,6 +218,7 @@ impl Event {
         match self {
             Event::Played { .. } => ev::PLAYED,
             Event::Summoned { .. } => ev::SUMMONED,
+            Event::SummonOverflow { .. } => ev::SUMMON_OVERFLOW,
             Event::Bought { .. } => ev::BOUGHT,
             Event::Sold { .. } => ev::SOLD,
             Event::SpellCast { .. } => ev::SPELL_CAST,
@@ -226,6 +242,7 @@ impl Event {
             Event::Consumed { .. } => ev::CONSUMED,
             Event::Discovered { .. } => ev::DISCOVERED,
             Event::AttackDone { .. } => ev::ATTACK_DONE,
+            Event::KeywordGained { .. } => ev::KEYWORD_GAINED,
         }
     }
 
@@ -234,6 +251,7 @@ impl Event {
         match *self {
             Event::Played { side, .. }
             | Event::Summoned { side, .. }
+            | Event::SummonOverflow { side, .. }
             | Event::Bought { side, .. }
             | Event::Sold { side, .. }
             | Event::SpellCast { side, .. }
@@ -256,6 +274,7 @@ impl Event {
             | Event::GemPlayed { side, .. }
             | Event::Consumed { side, .. }
             | Event::Discovered { side, .. }
+            | Event::KeywordGained { side, .. }
             | Event::AttackDone { side, .. } => side,
         }
     }

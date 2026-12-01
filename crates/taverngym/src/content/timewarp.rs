@@ -246,7 +246,7 @@ pub fn offer(c: &mut Ctx, side: Side, major: bool) -> Vec<(Item, i32)> {
     let mut shapes = [(3usize, 0usize), (2, 1), (1, 2)];
     c.g.rng.shuffle(&mut shapes);
     let mut best: Vec<&CardDef> = vec![];
-    let needs_power = experimental && !major && cands.iter().any(|d| is_power(d));
+    let needs_power = !major && cands.iter().any(|d| is_power(d));
     for (m1, s1) in shapes {
         if needs_power && s1 == 0 {
             continue;
@@ -378,7 +378,10 @@ fn bought_inner(c: &mut Ctx, side: Side, item: Item) {
     } else if c.g.players[p].hand.len() >= c.g.cfg.hand_size {
         c.g.players[p].hand_queue.push(item);
     } else {
-        c.add_to_hand(side, item);
+        if let Some(hid) = c.add_to_hand(side, item) {
+            // 伊特努丝：这里买的牌要锁到花掉 45 枚铸币（见 content::hold_for_hero）。
+            crate::content::hold_for_hero(c, side, hid);
+        }
     }
 }
 

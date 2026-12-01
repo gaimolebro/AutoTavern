@@ -185,14 +185,17 @@ pub fn scripts() -> Vec<(&'static str, Script)> {
                 ..E
             },
         ),
-        // Timewarped Collector: also damages adjacent minions. Rally: if you control 4 Golden
-        // minions, gain Divine Shield (same golden text). "4" = at least 4, itself included.
+        // Timewarped Collector: also damages adjacent minions. Rally: if you control other
+        // Golden minions, gain Divine Shield (same golden text).
         (
             "BG34_Giant_680",
             Script {
                 innate: Kw::CLEAVE,
                 rally: Some(|c, me, _| {
-                    if c.friendly_where(me.side, |m| m.golden).len() >= 4 {
+                    if !c
+                        .friendly_where(me.side, |m| m.golden && m.eid != me.eid)
+                        .is_empty()
+                    {
                         c.give_kw(me.eid, Kw::DIVINE_SHIELD);
                     }
                 }),
@@ -211,13 +214,15 @@ pub fn scripts() -> Vec<(&'static str, Script)> {
                 ..E
             },
         ),
-        // Timewarped Prismscale: Avenge (2): get 1 (2) Azerite Empowerment(s).
+        // Timewarped Prismscale: at the end of your turn, cast Azerite Empowerment twice.
         (
             "BG34_PreMadeChamp_022",
             Script {
-                avenge: Some((2, 2, |c, me| {
-                    give_n(c, me.side, AZERITE_EMPOWERMENT, me.g() as usize)
-                })),
+                end_of_turn: Some(|c, me| {
+                    for _ in 0..2 {
+                        c.cast_spell(me.side, cid(AZERITE_EMPOWERMENT), 0, 0, 0);
+                    }
+                }),
                 ..E
             },
         ),

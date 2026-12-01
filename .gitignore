@@ -48,3 +48,16 @@ guard-*.json
 *.npz
 *.npy
 *.pkl
+
+# patch migration backups and one-off dumps
+*.bak.json
+*.before_fix.json
+*.patched.orig.json
+full_debug*.txt
+all_results.txt
+final_results.txt
+
+# large local scraped card databases (not used by the repo scripts)
+hs_all_en.json
+hs_all_zh.json
+hs_cards_zh.json

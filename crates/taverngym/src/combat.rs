@@ -636,9 +636,9 @@ pub fn do_attack(ctx: &mut Ctx, side: Side, attacker: EntityId, defender: Entity
     ctx.defer_hits = true;
     let venom = ctx.minion(attacker).is_some_and(|m| m.has(Kw::VENOMOUS));
     ctx.keep_venom = cleave && venom;
-    let mut dealt = ctx.damage(attacker, defender, atk_a);
+    let mut dealt = ctx.damage_from_attack(attacker, defender, atk_a);
     for n in splash {
-        dealt = dealt.saturating_add(ctx.damage(attacker, n, atk_a));
+        dealt = dealt.saturating_add(ctx.damage_from_attack(attacker, n, atk_a));
     }
     if ctx.keep_venom {
         ctx.keep_venom = false;
@@ -649,7 +649,7 @@ pub fn do_attack(ctx: &mut Ctx, side: Side, attacker: EntityId, defender: Entity
         }
     }
     if !immune_attacking {
-        ctx.damage(defender, attacker, atk_d);
+        ctx.damage_from_attack(defender, attacker, atk_d);
     }
     ctx.defer_hits = false;
     ctx.flush_deferred();

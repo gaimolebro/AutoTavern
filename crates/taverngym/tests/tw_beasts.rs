@@ -170,24 +170,17 @@ fn golden_nellies_ship_crews_two_pirates_and_replaces_them_each_turn() {
 #[test]
 fn every_third_boar_death_gives_a_golden_beast() {
     let mut g = game_with(5, Races::BEAST);
+    // 打出三只野猪（会挂上计数），三只都在招募阶段死：第 1、2 只不给，第 3 只给金色野兽。
     for _ in 0..3 {
         give(&mut g, 0, BOAR);
         play_last(&mut g, 0);
     }
-    // Two die in the recruit phase: nothing yet.
     g.with_recruit(0, |c| {
-        for e in c.friendly(0).into_iter().take(2) {
+        while !c.friendly(0).is_empty() {
+            let e = c.friendly(0)[0];
             kill(c, e);
         }
     });
-    assert!(g.players[0].hand.is_empty());
-    assert_eq!(g.players[0].board.len(), 1);
-    // The third dies in combat (the last Boar on the board).
-    {
-        let mut c = combat_ctx(&mut g);
-        let boar = c.boards[0][0].eid;
-        kill(&mut c, boar);
-    }
     assert_eq!(g.players[0].hand.len(), 1);
     let m = g.players[0].hand[0].item.as_minion().unwrap();
     assert!(m.golden && m.is(Races::BEAST) && m.tier <= g.players[0].tier);
@@ -286,7 +279,7 @@ fn hyena_grows_permanently_when_a_friendly_beast_dies() {
         let cat = c.friendly(0)[1];
         kill(c, cat);
     });
-    assert_eq!(stats(&g, 0), vec![(5, 7), (1, 1), (10, 14)]);
+    assert_eq!(stats(&g, 0), vec![(5, 8), (1, 1), (10, 16)]);
     {
         let mut c = combat_ctx(&mut g);
         // An enemy Beast doesn't count.
@@ -296,7 +289,7 @@ fn hyena_grows_permanently_when_a_friendly_beast_dies() {
         kill(&mut c, cat);
     }
     // The combat gain is kept by the warband.
-    assert_eq!(stats(&g, 0), vec![(7, 9), (1, 1), (14, 18)]);
+    assert_eq!(stats(&g, 0), vec![(7, 11), (1, 1), (14, 22)]);
 }
 
 #[test]

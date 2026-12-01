@@ -1,0 +1,8537 @@
+{
+ "meta": {
+  "patch": "37.2",
+  "source": "https://hs.blizzard.cn/news/24316976/index.html",
+  "note": "第15赛季新随从/新酒馆法术/新英雄。id 为自造（官网未给 card id）；护甲官网未给，统一 0。",
+  "counts": {
+   "minions": 66,
+   "spells": 9,
+   "heroes": 2,
+   "tokens": 3
+  }
+ },
+ "add_cards": [
+  {
+   "id": "P372_M01",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "豪壮的火炮手",
+   "tier": 2,
+   "atk": 1,
+   "hp": 7,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "PIRATE"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "使命：在你的回合结束时本随从具有7点或以上攻击力，即可使你的铸币上限提高1枚。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M01_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M01_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "豪壮的火炮手",
+   "tier": 2,
+   "atk": 2,
+   "hp": 14,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "PIRATE"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "使命：在你的回合结束时本随从具有7点或以上攻击力，即可使你的铸币上限提高1枚。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M01"
+  },
+  {
+   "id": "P372_M02",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "豪壮的新兵",
+   "tier": 4,
+   "atk": 6,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MURLOC"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "战吼：使你手牌中的一张随从牌获得+6/+6。（在本回合中你每施放过一个酒馆法术都会提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M02_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M02_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "豪壮的新兵",
+   "tier": 4,
+   "atk": 12,
+   "hp": 12,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MURLOC"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "战吼：使你手牌中的一张随从牌获得+6/+6。（在本回合中你每施放过一个酒馆法术都会提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M02"
+  },
+  {
+   "id": "P372_M03",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "血鳍智者",
+   "tier": 5,
+   "atk": 6,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MURLOC"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "在你的回合结束时，施放你手牌中最左边的酒馆法术牌的一张复制（尽可能以本随从为目标）。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M03_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M03_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "血鳍智者",
+   "tier": 5,
+   "atk": 12,
+   "hp": 16,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MURLOC"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "在你的回合结束时，施放你手牌中最左边的酒馆法术牌的一张复制（尽可能以本随从为目标）。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M03"
+  },
+  {
+   "id": "P372_M04",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "机器人发射机",
+   "tier": 3,
+   "atk": 3,
+   "hp": 1,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "圣盾。使命：一旦5个友方随从失去圣盾，随机获取两张磁力机械牌。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M04_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M04_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "机器人发射机",
+   "tier": 3,
+   "atk": 6,
+   "hp": 2,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "圣盾。使命：一旦5个友方随从失去圣盾，随机获取两张磁力机械牌。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M04"
+  },
+  {
+   "id": "P372_M05",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "残暴的刺棘野猪人",
+   "tier": 4,
+   "atk": 4,
+   "hp": 7,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "QUILBOAR"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "在你花掉5枚铸币后，直到下回合，随机获得一个额外关键词。（还剩5枚！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M05_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M05_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "残暴的刺棘野猪人",
+   "tier": 4,
+   "atk": 8,
+   "hp": 14,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "QUILBOAR"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "在你花掉5枚铸币后，直到下回合，随机获得一个额外关键词。（还剩5枚！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M05"
+  },
+  {
+   "id": "P372_M06",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "整蛊灶火",
+   "tier": 4,
+   "atk": 7,
+   "hp": 7,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "使命：一旦友方随从获得额外关键词总计8次，获取一张惊喜元素。（还剩8次！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M06_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M06_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "整蛊灶火",
+   "tier": 4,
+   "atk": 14,
+   "hp": 14,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "使命：一旦友方随从获得额外关键词总计8次，获取一张惊喜元素。（还剩8次！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M06"
+  },
+  {
+   "id": "P372_M07",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "违规的银行职员",
+   "tier": 4,
+   "atk": 5,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "PIRATE"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "发动（1）：酒馆中卡牌消耗的铸币减少（1）枚。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M07_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M07_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "违规的银行职员",
+   "tier": 4,
+   "atk": 10,
+   "hp": 12,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "PIRATE"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "发动（1）：酒馆中卡牌消耗的铸币减少（1）枚。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M07"
+  },
+  {
+   "id": "P372_M08",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "地穴爬行者",
+   "tier": 3,
+   "atk": 5,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "UNDEAD"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "使命：一旦18个友方随从死亡，在本局对战中你的亡灵拥有+10攻击力（无论它们在哪）。（还剩18个！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M08_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M08_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "地穴爬行者",
+   "tier": 3,
+   "atk": 10,
+   "hp": 12,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "UNDEAD"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "使命：一旦18个友方随从死亡，在本局对战中你的亡灵拥有+10攻击力（无论它们在哪）。（还剩18个！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M08"
+  },
+  {
+   "id": "P372_M09",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "狡诈的变色龙",
+   "tier": 4,
+   "atk": 9,
+   "hp": 3,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "发动（2）：发现一张亡语随从牌。直到下回合，复制其亡语。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M09_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M09_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "狡诈的变色龙",
+   "tier": 4,
+   "atk": 18,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "发动（2）：发现一张亡语随从牌。直到下回合，复制其亡语。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M09"
+  },
+  {
+   "id": "P372_M10",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "廉价船员",
+   "tier": 1,
+   "atk": 2,
+   "hp": 2,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "PIRATE"
+   ],
+   "assoc": [],
+   "keywords": [
+    "TAUNT"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "嘲讽。本随从消耗的铸币为（2）枚。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M10_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M10_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "廉价船员",
+   "tier": 1,
+   "atk": 4,
+   "hp": 4,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "PIRATE"
+   ],
+   "assoc": [],
+   "keywords": [
+    "TAUNT"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "嘲讽。本随从消耗的铸币为（2）枚。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M10"
+  },
+  {
+   "id": "P372_M11",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "无畏的冒险者",
+   "tier": 5,
+   "atk": 4,
+   "hp": 4,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "QUILBOAR"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "战吼：本随从对一个友方野猪人施放2张鲜血宝石。（你的战队中每有一个不同的额外关键词都会提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M11_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M11_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "无畏的冒险者",
+   "tier": 5,
+   "atk": 8,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "QUILBOAR"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "战吼：本随从对一个友方野猪人施放2张鲜血宝石。（你的战队中每有一个不同的额外关键词都会提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M11"
+  },
+  {
+   "id": "P372_M12",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "防御机械体",
+   "tier": 5,
+   "atk": 3,
+   "hp": 10,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "TAUNT"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "嘲讽。每当本随从被攻击，使一个不同的友方随从获得圣盾。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M12_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M12_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "防御机械体",
+   "tier": 5,
+   "atk": 6,
+   "hp": 20,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "TAUNT"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "嘲讽。每当本随从被攻击，使一个不同的友方随从获得圣盾。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M12"
+  },
+  {
+   "id": "P372_M13",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "沙漠决斗者",
+   "tier": 6,
+   "atk": 6,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "每当一个友方元素获得一个额外关键词，使你的随从获得+6/+6。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M13_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M13_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "沙漠决斗者",
+   "tier": 6,
+   "atk": 12,
+   "hp": 12,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "每当一个友方元素获得一个额外关键词，使你的随从获得+6/+6。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M13"
+  },
+  {
+   "id": "P372_M14",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "飘荡灯神",
+   "tier": 3,
+   "atk": 6,
+   "hp": 5,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "每当一个友方元素获得一个额外关键词，获得+3/+4。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M14_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M14_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "飘荡灯神",
+   "tier": 3,
+   "atk": 12,
+   "hp": 10,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "每当一个友方元素获得一个额外关键词，获得+3/+4。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M14"
+  },
+  {
+   "id": "P372_M15",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "多面乐师",
+   "tier": 5,
+   "atk": 6,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "在你的回合结束时，使每个类型的各一个友方随从获得+3/+3并提升此效果。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M15_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M15_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "多面乐师",
+   "tier": 5,
+   "atk": 12,
+   "hp": 12,
+   "armor": 0,
+   "cost": 0,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "在你的回合结束时，使每个类型的各一个友方随从获得+3/+3并提升此效果。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M15"
+  },
+  {
+   "id": "P372_M16",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "热火舞者",
+   "tier": 4,
+   "atk": 4,
+   "hp": 4,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY",
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "战吼，亡语：随机获取一张元素祈咒。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M16_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M16_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "热火舞者",
+   "tier": 4,
+   "atk": 8,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY",
+    "DEATHRATTLE"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "战吼，亡语：随机获取一张元素祈咒。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M16"
+  },
+  {
+   "id": "P372_M17",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "年迈的枭兽",
+   "tier": 6,
+   "atk": 9,
+   "hp": 9,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "每当你对本随从施放法术，使你的野兽在本局对战中获得+2/+2（无论它们在哪）。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M17_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M17_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "年迈的枭兽",
+   "tier": 6,
+   "atk": 18,
+   "hp": 18,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "每当你对本随从施放法术，使你的野兽在本局对战中获得+2/+2（无论它们在哪）。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M17"
+  },
+  {
+   "id": "P372_M18",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "迸裂眼柄",
+   "tier": 3,
+   "atk": 1,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "每当你召唤一个畸变怪，使本随从和你的神明获得+2/+1。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M18_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M18_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "迸裂眼柄",
+   "tier": 3,
+   "atk": 2,
+   "hp": 12,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "每当你召唤一个畸变怪，使本随从和你的神明获得+2/+1。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M18"
+  },
+  {
+   "id": "P372_M19",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "无面通灵师",
+   "tier": 3,
+   "atk": 5,
+   "hp": 1,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [
+    "REBORN"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "复生。发动（0）：弃掉一张牌，使你最左边的畸变怪获得直到下回合的复生。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M19_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M19_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "无面通灵师",
+   "tier": 3,
+   "atk": 10,
+   "hp": 2,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [
+    "REBORN"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "复生。发动（0）：弃掉一张牌，使你最左边的畸变怪获得直到下回合的复生。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M19"
+  },
+  {
+   "id": "P372_M20",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "飞猴",
+   "tier": 3,
+   "atk": 4,
+   "hp": 4,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "亡语：获取2张香蕉果盘。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M20_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M20_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "飞猴",
+   "tier": 3,
+   "atk": 8,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "亡语：获取2张香蕉果盘。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M20"
+  },
+  {
+   "id": "P372_M21",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "自由斗士",
+   "tier": 5,
+   "atk": 6,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "PIRATE"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "每当你购买消耗为（2）或以下的牌，使你的海盗获得+4/+4。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M21_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M21_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "自由斗士",
+   "tier": 5,
+   "atk": 12,
+   "hp": 12,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "PIRATE"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "每当你购买消耗为（2）或以下的牌，使你的海盗获得+4/+4。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M21"
+  },
+  {
+   "id": "P372_M22",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "未来的斗士",
+   "tier": 2,
+   "atk": 2,
+   "hp": 2,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "在你的回合结束时，使你购买的下一张战吼随从牌的消耗减少（1）枚。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M22_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M22_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "未来的斗士",
+   "tier": 2,
+   "atk": 4,
+   "hp": 4,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "在你的回合结束时，使你购买的下一张战吼随从牌的消耗减少（1）枚。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M22"
+  },
+  {
+   "id": "P372_M23",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "鳄鱼人园丁",
+   "tier": 5,
+   "atk": 4,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MURLOC"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "在你使用3张随从牌后，随机获取一张等级3的酒馆法术牌。（还剩3张！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M23_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M23_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "鳄鱼人园丁",
+   "tier": 5,
+   "atk": 8,
+   "hp": 12,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MURLOC"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "在你使用3张随从牌后，随机获取一张等级3的酒馆法术牌。（还剩3张！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M23"
+  },
+  {
+   "id": "P372_M24",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "墓地潜伏者",
+   "tier": 3,
+   "atk": 5,
+   "hp": 5,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "UNDEAD"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "发动（0）：消灭一个其他友方亡灵以获得2枚铸币。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M24_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M24_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "墓地潜伏者",
+   "tier": 3,
+   "atk": 10,
+   "hp": 10,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "UNDEAD"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "发动（0）：消灭一个其他友方亡灵以获得2枚铸币。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M24"
+  },
+  {
+   "id": "P372_M25",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "巨硕恐狼",
+   "tier": 4,
+   "atk": 6,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BACON_RALLY"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "进击：获取一张戈德林的祝福。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M25_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M25_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "巨硕恐狼",
+   "tier": 4,
+   "atk": 12,
+   "hp": 12,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BACON_RALLY"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "进击：获取一张戈德林的祝福。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M25"
+  },
+  {
+   "id": "P372_M26",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "巨狼幼崽",
+   "tier": 3,
+   "atk": 4,
+   "hp": 5,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "战吼：获取一张戈德林的祝福。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M26_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M26_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "巨狼幼崽",
+   "tier": 3,
+   "atk": 8,
+   "hp": 10,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "战吼：获取一张戈德林的祝福。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M26"
+  },
+  {
+   "id": "P372_M27",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "灰雾渗透者",
+   "tier": 3,
+   "atk": 4,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MURLOC"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "使命：一旦本随从受到20点伤害，获取一张布莱恩的好戏。（还剩20点！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M27_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M27_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "灰雾渗透者",
+   "tier": 3,
+   "atk": 8,
+   "hp": 12,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MURLOC"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "使命：一旦本随从受到20点伤害，获取一张布莱恩的好戏。（还剩20点！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M27"
+  },
+  {
+   "id": "P372_M28",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "硬锤英雄",
+   "tier": 4,
+   "atk": 4,
+   "hp": 4,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "在一个友方随从失去圣盾后，使你的随从获得+1/+1。在你磁力吸附之后，提升此效果。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M28_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M28_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "硬锤英雄",
+   "tier": 4,
+   "atk": 8,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "在一个友方随从失去圣盾后，使你的随从获得+1/+1。在你磁力吸附之后，提升此效果。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M28"
+  },
+  {
+   "id": "P372_M29",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "强韧地狱犬",
+   "tier": 2,
+   "atk": 1,
+   "hp": 4,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "RUGGED"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "坚韧。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M29_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M29_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "强韧地狱犬",
+   "tier": 2,
+   "atk": 2,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "RUGGED"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "坚韧。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M29"
+  },
+  {
+   "id": "P372_M30",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "恶意砍价者",
+   "tier": 2,
+   "atk": 3,
+   "hp": 4,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "PIRATE"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "在你的回合开始时，随机使酒馆中两张牌的消耗减少（1）枚。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M30_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M30_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "恶意砍价者",
+   "tier": 2,
+   "atk": 6,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "PIRATE"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "在你的回合开始时，随机使酒馆中两张牌的消耗减少（1）枚。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M30"
+  },
+  {
+   "id": "P372_M31",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "小鬼大帝",
+   "tier": 3,
+   "atk": 4,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "RUGGED",
+    "TAUNT"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "嘲讽。坚韧。使命：一旦本随从被攻击5次，随机获取一张金色恶魔牌。（还剩5次！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M31_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M31_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "小鬼大帝",
+   "tier": 3,
+   "atk": 8,
+   "hp": 12,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "RUGGED",
+    "TAUNT"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "嘲讽。坚韧。使命：一旦本随从被攻击5次，随机获取一张金色恶魔牌。（还剩5次！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M31"
+  },
+  {
+   "id": "P372_M32",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "裂地元素",
+   "tier": 6,
+   "atk": 8,
+   "hp": 3,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "亡语：使你的元素获得+2/+2。（在本局对战中，你每使用过一张元素牌都会提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M32_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M32_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "裂地元素",
+   "tier": 6,
+   "atk": 16,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "亡语：使你的元素获得+2/+2。（在本局对战中，你每使用过一张元素牌都会提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M32"
+  },
+  {
+   "id": "P372_M33",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "明光生成机",
+   "tier": 6,
+   "atk": 6,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "在一个友方随从失去圣盾后，你的酒馆法术在本局对战中使随从额外获得+1攻击力。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M33_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M33_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "明光生成机",
+   "tier": 6,
+   "atk": 12,
+   "hp": 12,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "在一个友方随从失去圣盾后，你的酒馆法术在本局对战中使随从额外获得+1攻击力。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M33"
+  },
+  {
+   "id": "P372_M34",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "罗缇，魔暴龙形态",
+   "tier": 5,
+   "atk": 10,
+   "hp": 10,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "使命：一旦本随从造成60点伤害，随机获取一张等级7的随从牌。（还剩60点！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M34_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M34_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "罗缇，魔暴龙形态",
+   "tier": 5,
+   "atk": 20,
+   "hp": 20,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "使命：一旦本随从造成60点伤害，随机获取一张等级7的随从牌。（还剩60点！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M34"
+  },
+  {
+   "id": "P372_M35",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "无情的看守",
+   "tier": 6,
+   "atk": 5,
+   "hp": 11,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [
+    "AVENGE"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "复仇（4）：对生命值最高的敌方随从造成等同于本随从攻击力的伤害。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M35_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M35_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "无情的看守",
+   "tier": 6,
+   "atk": 10,
+   "hp": 22,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [
+    "AVENGE"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "复仇（4）：对生命值最高的敌方随从造成等同于本随从攻击力的伤害。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M35"
+  },
+  {
+   "id": "P372_M36",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "散漫的睡魔",
+   "tier": 5,
+   "atk": 6,
+   "hp": 5,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "RUGGED"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "坚韧。每当本随从被攻击时，随机获取一张酒馆法术牌。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M36_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M36_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "散漫的睡魔",
+   "tier": 5,
+   "atk": 12,
+   "hp": 10,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "RUGGED"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "坚韧。每当本随从被攻击时，随机获取一张酒馆法术牌。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M36"
+  },
+  {
+   "id": "P372_M37",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "着魔的工匠",
+   "tier": 2,
+   "atk": 4,
+   "hp": 4,
+   "armor": 0,
+   "cost": 0,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "使命：购买5张牌，即可发现一个等级4的随从。（还剩5张！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M37_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M37_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "着魔的工匠",
+   "tier": 2,
+   "atk": 8,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "使命：购买5张牌，即可发现一个等级4的随从。（还剩5张！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M37"
+  },
+  {
+   "id": "P372_M38",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "噩兆软泥怪",
+   "tier": 5,
+   "atk": 5,
+   "hp": 3,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY",
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "Battlecry, Deathrattle: Get a Growing Ooze.",
+   "text_zh": "战吼，亡语：获取一张成长软泥怪。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M38_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M38_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "噩兆软泥怪",
+   "tier": 5,
+   "atk": 10,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY",
+    "DEATHRATTLE"
+   ],
+   "pools": [],
+   "text": "Battlecry, Deathrattle: Get 2 Growing Oozes.",
+   "text_zh": "战吼，亡语：获取2张成长软泥怪。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M38"
+  },
+  {
+   "id": "P372_M39",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "化骨亡灵",
+   "tier": 4,
+   "atk": 4,
+   "hp": 4,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "UNDEAD"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "每当你对本随从施放法术，召唤一个1/1的骷髅。（每回合限3次。）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M39_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M39_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "化骨亡灵",
+   "tier": 4,
+   "atk": 8,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "UNDEAD"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "每当你对本随从施放法术，召唤一个1/1的骷髅。（每回合限3次。）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M39"
+  },
+  {
+   "id": "P372_M40",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "痛苦汇集者",
+   "tier": 4,
+   "atk": 6,
+   "hp": 3,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "在本局对战中，你的英雄每受到过一点伤害，便拥有+1/+2（无论本随从在哪）。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M40_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M40_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "痛苦汇集者",
+   "tier": 4,
+   "atk": 12,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "在本局对战中，你的英雄每受到过一点伤害，便拥有+1/+2（无论本随从在哪）。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M40"
+  },
+  {
+   "id": "P372_M41",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "巡逻石像鬼",
+   "tier": 2,
+   "atk": 3,
+   "hp": 3,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "UNDEAD"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "战吼：获取一张邪恶仪式。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M41_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M41_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "巡逻石像鬼",
+   "tier": 2,
+   "atk": 6,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "UNDEAD"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "战吼：获取一张邪恶仪式。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M41"
+  },
+  {
+   "id": "P372_M42",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "聚集的奴隶主",
+   "tier": 1,
+   "atk": 2,
+   "hp": 3,
+   "armor": 0,
+   "cost": 0,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "使命：填满你的战队，即可使你的随从永久获得+2/+1。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M42_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M42_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "聚集的奴隶主",
+   "tier": 1,
+   "atk": 4,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "使命：填满你的战队，即可使你的随从永久获得+2/+1。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M42"
+  },
+  {
+   "id": "P372_M43",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "原型构筑机",
+   "tier": 3,
+   "atk": 1,
+   "hp": 1,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "每场战斗中，一旦你有空位，召唤一个星元自动机。使其获得本随从的额外关键词。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M43_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M43_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "原型构筑机",
+   "tier": 3,
+   "atk": 2,
+   "hp": 2,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "每场战斗中，一旦你有空位，召唤一个星元自动机。使其获得本随从的额外关键词。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M43"
+  },
+  {
+   "id": "P372_M44",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "蛙鸣魔法师",
+   "tier": 5,
+   "atk": 4,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "AVENGE"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "复仇（4）：在本局对战中，你的酒馆法术使随从额外获得+1/+2。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M44_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M44_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "蛙鸣魔法师",
+   "tier": 5,
+   "atk": 8,
+   "hp": 16,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "AVENGE"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "复仇（4）：在本局对战中，你的酒馆法术使随从额外获得+1/+2。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M44"
+  },
+  {
+   "id": "P372_M45",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "无情的追猎者",
+   "tier": 3,
+   "atk": 4,
+   "hp": 3,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "PIRATE"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "当你出售本随从时，刷新酒馆，使其中额外加入两张消耗为（1）的悬赏令。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M45_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M45_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "无情的追猎者",
+   "tier": 3,
+   "atk": 8,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "PIRATE"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "当你出售本随从时，刷新酒馆，使其中额外加入两张消耗为（1）的悬赏令。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M45"
+  },
+  {
+   "id": "P372_M46",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "萨隆邪铁巨怪",
+   "tier": 4,
+   "atk": 4,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "UNDEAD"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "每当你即将召唤放不下的随从，使你生命值最高的随从获得+10/+10。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M46_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M46_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "萨隆邪铁巨怪",
+   "tier": 4,
+   "atk": 8,
+   "hp": 12,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "UNDEAD"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "每当你即将召唤放不下的随从，使你生命值最高的随从获得+10/+10。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M46"
+  },
+  {
+   "id": "P372_M47",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "鳞甲龙君",
+   "tier": 6,
+   "atk": 5,
+   "hp": 7,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "发动（2）：施放巨龙风暴。在你使用一张龙牌后，复原此效果。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M47_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M47_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "鳞甲龙君",
+   "tier": 6,
+   "atk": 10,
+   "hp": 14,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "发动（2）：施放巨龙风暴。在你使用一张龙牌后，复原此效果。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M47"
+  },
+  {
+   "id": "P372_M48",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "惊悚管理员",
+   "tier": 4,
+   "atk": 5,
+   "hp": 4,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "UNDEAD"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "发动（1）：对另一个亡灵施放邪恶仪式。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M48_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M48_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "惊悚管理员",
+   "tier": 4,
+   "atk": 10,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "UNDEAD"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "发动（1）：对另一个亡灵施放邪恶仪式。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M48"
+  },
+  {
+   "id": "P372_M49",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "被缚的影魔",
+   "tier": 5,
+   "atk": 4,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "UNDEAD"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "每当一个友方亡语随从死亡，你的亡灵在本局对战中拥有+2攻击力（无论它们在哪）。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M49_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M49_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "被缚的影魔",
+   "tier": 5,
+   "atk": 8,
+   "hp": 16,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "UNDEAD"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "每当一个友方亡语随从死亡，你的亡灵在本局对战中拥有+2攻击力（无论它们在哪）。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M49"
+  },
+  {
+   "id": "P372_M50",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "蹒跚的暗影魔",
+   "tier": 5,
+   "atk": 4,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "发动（0）：弃一张牌以及相邻的牌。每弃掉一张，获得1枚铸币。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M50_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M50_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "蹒跚的暗影魔",
+   "tier": 5,
+   "atk": 8,
+   "hp": 16,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "发动（0）：弃一张牌以及相邻的牌。每弃掉一张，获得1枚铸币。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M50"
+  },
+  {
+   "id": "P372_M51",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "粘稠软泥怪",
+   "tier": 3,
+   "atk": 2,
+   "hp": 4,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BACON_RALLY"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "Rally: Get a Growing Ooze.",
+   "text_zh": "进击：获取一张成长软泥怪。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M51_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M51_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "粘稠软泥怪",
+   "tier": 3,
+   "atk": 4,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BACON_RALLY"
+   ],
+   "pools": [],
+   "text": "Rally: Get 2 Growing Oozes.",
+   "text_zh": "进击：获取2张成长软泥怪。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M51"
+  },
+  {
+   "id": "P372_M52",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "滑滑",
+   "tier": 3,
+   "atk": 4,
+   "hp": 3,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MURLOC"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "发动（0）：选择你手牌中一张使随从获得属性值的酒馆法术牌，使其额外获得+3/+3。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M52_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M52_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "滑滑",
+   "tier": 3,
+   "atk": 8,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MURLOC"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "发动（0）：选择你手牌中一张使随从获得属性值的酒馆法术牌，使其额外获得+3/+3。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M52"
+  },
+  {
+   "id": "P372_M53",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "电涌圣洁庇护机",
+   "tier": 6,
+   "atk": 4,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "在你对本随从施放法术后，施放圣洁庇护。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M53_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M53_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "电涌圣洁庇护机",
+   "tier": 6,
+   "atk": 8,
+   "hp": 16,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "在你对本随从施放法术后，施放圣洁庇护。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M53"
+  },
+  {
+   "id": "P372_M54",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "污秽拷问者",
+   "tier": 5,
+   "atk": 4,
+   "hp": 9,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "每当你召唤一个畸变怪，使其获得+3攻击力。（在本局对战中你每弃掉一张牌都会提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M54_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M54_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "污秽拷问者",
+   "tier": 5,
+   "atk": 8,
+   "hp": 18,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "每当你召唤一个畸变怪，使其获得+3攻击力。（在本局对战中你每弃掉一张牌都会提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M54"
+  },
+  {
+   "id": "P372_M55",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "神殿守卫",
+   "tier": 4,
+   "atk": 3,
+   "hp": 5,
+   "armor": 0,
+   "cost": 0,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "发动（0）：直到下回合，使另一个随从获得2个随机额外关键词。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M55_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M55_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "神殿守卫",
+   "tier": 4,
+   "atk": 6,
+   "hp": 10,
+   "armor": 0,
+   "cost": 0,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "发动（0）：直到下回合，使另一个随从获得2个随机额外关键词。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M55"
+  },
+  {
+   "id": "P372_M56",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "顽强的棘刺女巫",
+   "tier": 3,
+   "atk": 3,
+   "hp": 3,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "QUILBOAR"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "使命：一旦对本随从施放8个法术，你的鲜血宝石在本局对战中使随从额外获得+2/+3。（还剩8个！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M56_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M56_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "顽强的棘刺女巫",
+   "tier": 3,
+   "atk": 6,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "QUILBOAR"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "使命：一旦对本随从施放8个法术，你的鲜血宝石在本局对战中使随从额外获得+2/+3。（还剩8个！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M56"
+  },
+  {
+   "id": "P372_M57",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "雷霆骑士",
+   "tier": 5,
+   "atk": 5,
+   "hp": 5,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "当你出售本随从时，获取一张号令元素。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M57_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M57_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "雷霆骑士",
+   "tier": 5,
+   "atk": 10,
+   "hp": 10,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "当你出售本随从时，获取一张号令元素。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M57"
+  },
+  {
+   "id": "P372_M58",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "越时坐骑",
+   "tier": 4,
+   "atk": 4,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BACON_RALLY",
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "亡语，进击：获取一张回响咆哮。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M58_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M58_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "越时坐骑",
+   "tier": 4,
+   "atk": 8,
+   "hp": 12,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BACON_RALLY",
+    "DEATHRATTLE"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "亡语，进击：获取一张回响咆哮。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M58"
+  },
+  {
+   "id": "P372_M59",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "海啸冲浪者",
+   "tier": 3,
+   "atk": 3,
+   "hp": 3,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "在你的回合结束时，随机获取一张元素祈咒。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M59_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M59_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "海啸冲浪者",
+   "tier": 3,
+   "atk": 6,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "在你的回合结束时，随机获取一张元素祈咒。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M59"
+  },
+  {
+   "id": "P372_M60",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "暮光截击飞龙",
+   "tier": 4,
+   "atk": 3,
+   "hp": 5,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "在你的回合结束时，随机获取一张多彩幼龙。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M60_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M60_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "暮光截击飞龙",
+   "tier": 4,
+   "atk": 6,
+   "hp": 10,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "在你的回合结束时，随机获取一张多彩幼龙。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M60"
+  },
+  {
+   "id": "P372_M61",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "强大的尤尔查",
+   "tier": 4,
+   "atk": 4,
+   "hp": 4,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "亡语：召唤一只2/2的猿猴。（在本局对战中你每施放一个酒馆法术都会提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M61_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M61_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "强大的尤尔查",
+   "tier": 4,
+   "atk": 8,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "亡语：召唤一只2/2的猿猴。（在本局对战中你每施放一个酒馆法术都会提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M61"
+  },
+  {
+   "id": "P372_M62",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "孢林感染者",
+   "tier": 4,
+   "atk": 6,
+   "hp": 4,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "亡语：召唤两个1/1的触手，并使其获得本随从的攻击力。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M62_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M62_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "孢林感染者",
+   "tier": 4,
+   "atk": 12,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "亡语：召唤两个1/1的触手，并使其获得本随从的攻击力。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M62"
+  },
+  {
+   "id": "P372_M63",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "复仇的布道者",
+   "tier": 4,
+   "atk": 2,
+   "hp": 7,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [
+    "AVENGE"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "复仇（3）：使你的神明获得+7/+7。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M63_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M63_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "复仇的布道者",
+   "tier": 4,
+   "atk": 4,
+   "hp": 14,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [
+    "AVENGE"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "复仇（3）：使你的神明获得+7/+7。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M63"
+  },
+  {
+   "id": "P372_M64",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "虚触大地祭司",
+   "tier": 5,
+   "atk": 5,
+   "hp": 7,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "QUILBOAR"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "每当一个友方随从获得一个额外关键词，本随从对你的所有随从各施放2张鲜血宝石。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M64_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M64_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "虚触大地祭司",
+   "tier": 5,
+   "atk": 10,
+   "hp": 14,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "QUILBOAR"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "每当一个友方随从获得一个额外关键词，本随从对你的所有随从各施放2张鲜血宝石。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M64"
+  },
+  {
+   "id": "P372_M65",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "观潮元素",
+   "tier": 5,
+   "atk": 4,
+   "hp": 8,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "在你的回合结束时，使你的元素获得+3/+3。你的战队中每有一个不同的额外关键词，重复一次。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M65_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M65_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "观潮元素",
+   "tier": 5,
+   "atk": 8,
+   "hp": 16,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "",
+   "text_zh": "在你的回合结束时，使你的元素获得+3/+3。你的战队中每有一个不同的额外关键词，重复一次。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M65"
+  },
+  {
+   "id": "P372_M66",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "年轻的穆克拉",
+   "tier": 2,
+   "atk": 1,
+   "hp": 1,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [
+    "minion"
+   ],
+   "text": "",
+   "text_zh": "战吼：获取2张香蕉果盘。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "P372_M66_G",
+   "normal": ""
+  },
+  {
+   "id": "P372_M66_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "",
+   "name_zh": "年轻的穆克拉",
+   "tier": 2,
+   "atk": 2,
+   "hp": 2,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [],
+   "text": "",
+   "text_zh": "战吼：获取2张香蕉果盘。",
+   "unimplemented": true,
+   "pool_tag": 0,
+   "reachable": true,
+   "golden": "",
+   "normal": "P372_M66"
+  },
+  {
+   "id": "P372_S01",
+   "dbf": 0,
+   "kind": "tavern_spell",
+   "name": "",
+   "name_zh": "号令元素",
+   "tier": 5,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 3,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "golden": "",
+   "normal": "",
+   "pools": [
+    "spell"
+   ],
+   "text": "",
+   "text_zh": "获取全部4张元素祈咒。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true
+  },
+  {
+   "id": "P372_S02",
+   "dbf": 0,
+   "kind": "tavern_spell",
+   "name": "",
+   "name_zh": "巨龙风暴",
+   "tier": 6,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 3,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "golden": "",
+   "normal": "",
+   "pools": [
+    "spell"
+   ],
+   "text": "",
+   "text_zh": "使你的龙获得“在你的回合结束时，获得+2/+2。”",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true
+  },
+  {
+   "id": "P372_S03",
+   "dbf": 0,
+   "kind": "tavern_spell",
+   "name": "",
+   "name_zh": "戈德林的祝福",
+   "tier": 4,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "golden": "",
+   "normal": "",
+   "pools": [
+    "spell"
+   ],
+   "text": "",
+   "text_zh": "在本局对战中，你的野兽拥有+1/+1（无论它们在哪）。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true
+  },
+  {
+   "id": "P372_S04",
+   "dbf": 0,
+   "kind": "tavern_spell",
+   "name": "",
+   "name_zh": "气之祈咒",
+   "tier": 4,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "WINDFURY"
+   ],
+   "golden": "",
+   "normal": "",
+   "pools": [
+    "spell"
+   ],
+   "text": "",
+   "text_zh": "使一个随从获得+5/+5。如果该随从是元素，还会使其获得直到下回合的风怒。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true
+  },
+  {
+   "id": "P372_S05",
+   "dbf": 0,
+   "kind": "tavern_spell",
+   "name": "",
+   "name_zh": "土之祈咒",
+   "tier": 2,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "TAUNT"
+   ],
+   "golden": "",
+   "normal": "",
+   "pools": [
+    "spell"
+   ],
+   "text": "",
+   "text_zh": "使一个随从获得+3/+3。如果该随从是元素，还会使其获得直到下回合的嘲讽。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true
+  },
+  {
+   "id": "P372_S06",
+   "dbf": 0,
+   "kind": "tavern_spell",
+   "name": "",
+   "name_zh": "火之祈咒",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "REBORN"
+   ],
+   "golden": "",
+   "normal": "",
+   "pools": [
+    "spell"
+   ],
+   "text": "",
+   "text_zh": "使一个随从获得+4/+4。如果该随从是元素，还会使其获得直到下回合的复生。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true
+  },
+  {
+   "id": "P372_S07",
+   "dbf": 0,
+   "kind": "tavern_spell",
+   "name": "",
+   "name_zh": "水之祈咒",
+   "tier": 5,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD"
+   ],
+   "golden": "",
+   "normal": "",
+   "pools": [
+    "spell"
+   ],
+   "text": "",
+   "text_zh": "使一个随从获得+6/+6。如果该随从是元素，还会使其获得直到下回合的圣盾。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true
+  },
+  {
+   "id": "P372_S08",
+   "dbf": 0,
+   "kind": "tavern_spell",
+   "name": "",
+   "name_zh": "剧烈生长",
+   "tier": 4,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "golden": "",
+   "normal": "",
+   "pools": [
+    "spell"
+   ],
+   "text": "",
+   "text_zh": "选择一个随从。随机施放2个酒馆法术（尽可能以其为目标）。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true
+  },
+  {
+   "id": "P372_S09",
+   "dbf": 0,
+   "kind": "tavern_spell",
+   "name": "",
+   "name_zh": "邪恶仪式",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "golden": "",
+   "normal": "",
+   "pools": [
+    "spell"
+   ],
+   "text": "",
+   "text_zh": "使一个亡灵获得“亡语：召唤两个1/1的骷髅。”",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": true
+  },
+  {
+   "dbf": 0,
+   "tier": 0,
+   "atk": 0,
+   "hp": 30,
+   "armor": 0,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "golden": "",
+   "normal": "",
+   "pool_tag": 0,
+   "reachable": true,
+   "id": "BG37_HERO_100",
+   "kind": "hero",
+   "name": "",
+   "name_zh": "伊特努丝",
+   "cost": 0,
+   "pools": [
+    "hero"
+   ],
+   "text": "",
+   "text_zh": "",
+   "hero_power": "BG37_HERO_100p",
+   "buddy": ""
+  },
+  {
+   "dbf": 0,
+   "tier": 0,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "golden": "",
+   "normal": "",
+   "pool_tag": 0,
+   "reachable": true,
+   "id": "BG37_HERO_100p",
+   "kind": "hero_power",
+   "name": "",
+   "name_zh": "永恒黎明",
+   "cost": 0,
+   "pools": [],
+   "text": "Skip your first turn and go to the Greater Timewarp instead. Lock the cards you buy there until you have spent 45 Gold. (45 Gold left!)",
+   "text_zh": "跳过你的第一回合，改为前往大型时空扭曲。锁定你在其中购买的牌，直到你花掉45枚铸币才可以使用。（还剩45枚！）",
+   "unimplemented": false
+  },
+  {
+   "dbf": 0,
+   "tier": 0,
+   "atk": 0,
+   "hp": 30,
+   "armor": 0,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "golden": "",
+   "normal": "",
+   "pool_tag": 0,
+   "reachable": true,
+   "id": "BG37_HERO_101",
+   "kind": "hero",
+   "name": "",
+   "name_zh": "大头目梵妮莎",
+   "cost": 0,
+   "pools": [
+    "hero"
+   ],
+   "text": "",
+   "text_zh": "",
+   "hero_power": "BG37_HERO_101p",
+   "buddy": ""
+  },
+  {
+   "dbf": 0,
+   "tier": 0,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "golden": "",
+   "normal": "",
+   "pool_tag": 0,
+   "reachable": true,
+   "id": "BG37_HERO_101p",
+   "kind": "hero_power",
+   "name": "",
+   "name_zh": "战术利刃",
+   "cost": 2,
+   "pools": [],
+   "text": "Discover a Tier 1 minion. (Improves for each minion you buy this turn!)",
+   "text_zh": "发现一个等级1的随从。（在本回合中你每购买过一个随从都会提升！）",
+   "unimplemented": false
+  },
+  {
+   "id": "P372_M38t",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "Growing Ooze",
+   "name_zh": "成长软泥怪",
+   "tier": 1,
+   "atk": 2,
+   "hp": 1,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [],
+   "text": "If you discard this, give your minions and Deity +2/+1. Improve future Growing Oozes' effect by that much. (Can't be tripled.)",
+   "text_zh": "如果你弃掉本牌，使你的随从和神明获得+2/+1。提升此后成长软泥怪的效果。（无法三连。）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "golden": "",
+   "normal": ""
+  },
+  {
+   "id": "P372_M61t",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "Yur’Cha Ape",
+   "name_zh": "猿猴",
+   "tier": 1,
+   "atk": 2,
+   "hp": 2,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "golden": "",
+   "normal": "",
+   "pools": [],
+   "text": "",
+   "text_zh": "",
+   "pool_tag": 0,
+   "reachable": false,
+   "unimplemented": false
+  },
+  {
+   "id": "P372_M62t",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "Tentacle",
+   "name_zh": "触手",
+   "tier": 1,
+   "atk": 1,
+   "hp": 1,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "ABERRATION"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "golden": "",
+   "normal": "",
+   "pools": [],
+   "text": "",
+   "text_zh": "",
+   "pool_tag": 0,
+   "reachable": false,
+   "unimplemented": false
+  },
+  {
+   "id": "BG28_590",
+   "dbf": 105523,
+   "kind": "minion",
+   "name": "Emerald Proto-Whelp",
+   "name_zh": "翡翠始祖雏龙",
+   "tier": 1,
+   "atk": 0,
+   "hp": 3,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "TRIGGER_VISUAL"
+   ],
+   "golden": "BG28_590_G",
+   "normal": "",
+   "pools": [
+    "minion"
+   ],
+   "text": "At the end of your turn, gain +1/+1.",
+   "text_zh": "在你的回合结束时，获得+1/+1。",
+   "pool_tag": 0,
+   "reachable": true
+  },
+  {
+   "id": "BG28_590_G",
+   "dbf": 0,
+   "kind": "minion",
+   "name": "Emerald Proto-Whelp",
+   "name_zh": "翡翠始祖雏龙",
+   "tier": 1,
+   "atk": 0,
+   "hp": 6,
+   "armor": 0,
+   "cost": 0,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "TRIGGER_VISUAL"
+   ],
+   "golden": "",
+   "normal": "BG28_590",
+   "pools": [],
+   "text": "At the end of your turn, gain +2/+2.",
+   "text_zh": "在你的回合结束时，获得+2/+2。",
+   "pool_tag": 0,
+   "reachable": true
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "扣子之力",
+   "name_zh": "扣子之力",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2时光标记] 购买时施放。将“藏品增生”变为你的第二英雄技能。",
+   "text_zh": "[2时光标记] 购买时施放。将“藏品增生”变为你的第二英雄技能。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S001",
+   "golden": "BG37_TW_S001_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "扣子之力",
+   "name_zh": "扣子之力",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2时光标记] 购买时施放。将“藏品增生”变为你的第二英雄技能。",
+   "text_zh": "[2时光标记] 购买时施放。将“藏品增生”变为你的第二英雄技能。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S001_G",
+   "golden": "",
+   "normal": "BG37_TW_S001"
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "克劳沃斯之力",
+   "name_zh": "克劳沃斯之力",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1时光标记] 购买时施放。将“双倍速”变为你的第二英雄技能。",
+   "text_zh": "[1时光标记] 购买时施放。将“双倍速”变为你的第二英雄技能。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S002",
+   "golden": "BG37_TW_S002_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "克劳沃斯之力",
+   "name_zh": "克劳沃斯之力",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1时光标记] 购买时施放。将“双倍速”变为你的第二英雄技能。",
+   "text_zh": "[1时光标记] 购买时施放。将“双倍速”变为你的第二英雄技能。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S002_G",
+   "golden": "",
+   "normal": "BG37_TW_S002"
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "姆诺兹多之力",
+   "name_zh": "姆诺兹多之力",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2时光标记] 购买时施放。将“平行时间线”变为你的第二英雄技能。",
+   "text_zh": "[2时光标记] 购买时施放。将“平行时间线”变为你的第二英雄技能。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S003",
+   "golden": "BG37_TW_S003_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "姆诺兹多之力",
+   "name_zh": "姆诺兹多之力",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2时光标记] 购买时施放。将“平行时间线”变为你的第二英雄技能。",
+   "text_zh": "[2时光标记] 购买时施放。将“平行时间线”变为你的第二英雄技能。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S003_G",
+   "golden": "",
+   "normal": "BG37_TW_S003"
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "蛇眼之力",
+   "name_zh": "蛇眼之力",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1时光标记] 购买时施放。将“好运当投”变为你的第二英雄技能。",
+   "text_zh": "[1时光标记] 购买时施放。将“好运当投”变为你的第二英雄技能。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S004",
+   "golden": "BG37_TW_S004_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "蛇眼之力",
+   "name_zh": "蛇眼之力",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1时光标记] 购买时施放。将“好运当投”变为你的第二英雄技能。",
+   "text_zh": "[1时光标记] 购买时施放。将“好运当投”变为你的第二英雄技能。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S004_G",
+   "golden": "",
+   "normal": "BG37_TW_S004"
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "泽里克之力",
+   "name_zh": "泽里克之力",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2时光标记] 购买时施放。将“克隆展览”变为你的第二英雄技能。",
+   "text_zh": "[2时光标记] 购买时施放。将“克隆展览”变为你的第二英雄技能。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S005",
+   "golden": "BG37_TW_S005_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "泽里克之力",
+   "name_zh": "泽里克之力",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2时光标记] 购买时施放。将“克隆展览”变为你的第二英雄技能。",
+   "text_zh": "[2时光标记] 购买时施放。将“克隆展览”变为你的第二英雄技能。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S005_G",
+   "golden": "",
+   "normal": "BG37_TW_S005"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲深海融合怪",
+   "name_zh": "时空扭曲深海融合怪",
+   "tier": 3,
+   "atk": 5,
+   "hp": 6,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "ALL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 5/6。发动（1）：选择另一个友方随从，发现一张相同类型的随从牌。",
+   "text_zh": "[2枚时光标记] 5/6。发动（1）：选择另一个友方随从，发现一张相同类型的随从牌。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S006",
+   "golden": "BG37_TW_S006_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲深海融合怪",
+   "name_zh": "时空扭曲深海融合怪",
+   "tier": 3,
+   "atk": 10,
+   "hp": 12,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "ALL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 5/6。发动（1）：选择另一个友方随从，发现一张相同类型的随从牌。",
+   "text_zh": "[2枚时光标记] 5/6。发动（1）：选择另一个友方随从，发现一张相同类型的随从牌。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S006_G",
+   "golden": "",
+   "normal": "BG37_TW_S006"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲实验室助理",
+   "name_zh": "时空扭曲实验室助理",
+   "tier": 3,
+   "atk": 5,
+   "hp": 6,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY",
+    "BACON_RALLY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 5/6。战吼，进击：在你的下3次刷新中各添加一个恶魔饲料。",
+   "text_zh": "[1枚时光标记] 5/6。战吼，进击：在你的下3次刷新中各添加一个恶魔饲料。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S007",
+   "golden": "BG37_TW_S007_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲实验室助理",
+   "name_zh": "时空扭曲实验室助理",
+   "tier": 3,
+   "atk": 10,
+   "hp": 12,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY",
+    "BACON_RALLY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 5/6。战吼，进击：在你的下3次刷新中各添加一个恶魔饲料。",
+   "text_zh": "[1枚时光标记] 5/6。战吼，进击：在你的下3次刷新中各添加一个恶魔饲料。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S007_G",
+   "golden": "",
+   "normal": "BG37_TW_S007"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲雪崩召唤者",
+   "name_zh": "时空扭曲雪崩召唤者",
+   "tier": 3,
+   "atk": 4,
+   "hp": 6,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/6。发动（0）：出售一个友方元素以获得其额外关键词和属性值。",
+   "text_zh": "[1枚时光标记] 4/6。发动（0）：出售一个友方元素以获得其额外关键词和属性值。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S008",
+   "golden": "BG37_TW_S008_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲雪崩召唤者",
+   "name_zh": "时空扭曲雪崩召唤者",
+   "tier": 3,
+   "atk": 8,
+   "hp": 12,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/6。发动（0）：出售一个友方元素以获得其额外关键词和属性值。",
+   "text_zh": "[1枚时光标记] 4/6。发动（0）：出售一个友方元素以获得其额外关键词和属性值。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S008_G",
+   "golden": "",
+   "normal": "BG37_TW_S008"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲爆破手",
+   "name_zh": "时空扭曲爆破手",
+   "tier": 3,
+   "atk": 5,
+   "hp": 4,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE",
+    "BATTLECRY",
+    "BACON_RALLY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 5/4。战吼，亡语，进击：获取一张上锁宝箱。如果你已有宝箱，改为使其提前一回合打开。",
+   "text_zh": "[1枚时光标记] 5/4。战吼，亡语，进击：获取一张上锁宝箱。如果你已有宝箱，改为使其提前一回合打开。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S009",
+   "golden": "BG37_TW_S009_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲爆破手",
+   "name_zh": "时空扭曲爆破手",
+   "tier": 3,
+   "atk": 10,
+   "hp": 8,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE",
+    "BATTLECRY",
+    "BACON_RALLY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 5/4。战吼，亡语，进击：获取一张上锁宝箱。如果你已有宝箱，改为使其提前一回合打开。",
+   "text_zh": "[1枚时光标记] 5/4。战吼，亡语，进击：获取一张上锁宝箱。如果你已有宝箱，改为使其提前一回合打开。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S009_G",
+   "golden": "",
+   "normal": "BG37_TW_S009"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲氏族训练官",
+   "name_zh": "时空扭曲氏族训练官",
+   "tier": 3,
+   "atk": 4,
+   "hp": 4,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 4/4。发动（2）：使你攻击力最低的两个随从的属性值翻倍。",
+   "text_zh": "[2枚时光标记] 4/4。发动（2）：使你攻击力最低的两个随从的属性值翻倍。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S010",
+   "golden": "BG37_TW_S010_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲氏族训练官",
+   "name_zh": "时空扭曲氏族训练官",
+   "tier": 3,
+   "atk": 8,
+   "hp": 8,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 4/4。发动（2）：使你攻击力最低的两个随从的属性值翻倍。",
+   "text_zh": "[2枚时光标记] 4/4。发动（2）：使你攻击力最低的两个随从的属性值翻倍。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S010_G",
+   "golden": "",
+   "normal": "BG37_TW_S010"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲柔术鱼人",
+   "name_zh": "时空扭曲柔术鱼人",
+   "tier": 3,
+   "atk": 3,
+   "hp": 5,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "MURLOC"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BACON_RALLY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 3/5。进击：在本局对战中，你的酒馆法术使随从额外获得+1/+1。",
+   "text_zh": "[2枚时光标记] 3/5。进击：在本局对战中，你的酒馆法术使随从额外获得+1/+1。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S011",
+   "golden": "BG37_TW_S011_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲柔术鱼人",
+   "name_zh": "时空扭曲柔术鱼人",
+   "tier": 3,
+   "atk": 6,
+   "hp": 10,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "MURLOC"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BACON_RALLY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 3/5。进击：在本局对战中，你的酒馆法术使随从额外获得+1/+1。",
+   "text_zh": "[2枚时光标记] 3/5。进击：在本局对战中，你的酒馆法术使随从额外获得+1/+1。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S011_G",
+   "golden": "",
+   "normal": "BG37_TW_S011"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲巨狼幼崽",
+   "name_zh": "时空扭曲巨狼幼崽",
+   "tier": 3,
+   "atk": 8,
+   "hp": 5,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 8/5。亡语：获取一张戈德林的祝福。",
+   "text_zh": "[2枚时光标记] 8/5。亡语：获取一张戈德林的祝福。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S012",
+   "golden": "BG37_TW_S012_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲巨狼幼崽",
+   "name_zh": "时空扭曲巨狼幼崽",
+   "tier": 3,
+   "atk": 16,
+   "hp": 10,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 8/5。亡语：获取一张戈德林的祝福。",
+   "text_zh": "[2枚时光标记] 8/5。亡语：获取一张戈德林的祝福。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S012_G",
+   "golden": "",
+   "normal": "BG37_TW_S012"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲刀客",
+   "name_zh": "时空扭曲刀客",
+   "tier": 3,
+   "atk": 6,
+   "hp": 5,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 6/5。使命：将15张牌置入你的手牌，即可使你的酒馆法术在本局对战中使随从额外获得+5/+5。（还剩15张！）",
+   "text_zh": "[2枚时光标记] 6/5。使命：将15张牌置入你的手牌，即可使你的酒馆法术在本局对战中使随从额外获得+5/+5。（还剩15张！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S013",
+   "golden": "BG37_TW_S013_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲刀客",
+   "name_zh": "时空扭曲刀客",
+   "tier": 3,
+   "atk": 12,
+   "hp": 10,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 6/5。使命：将15张牌置入你的手牌，即可使你的酒馆法术在本局对战中使随从额外获得+5/+5。（还剩15张！）",
+   "text_zh": "[2枚时光标记] 6/5。使命：将15张牌置入你的手牌，即可使你的酒馆法术在本局对战中使随从额外获得+5/+5。（还剩15张！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S013_G",
+   "golden": "",
+   "normal": "BG37_TW_S013"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲公爵",
+   "name_zh": "时空扭曲公爵",
+   "tier": 3,
+   "atk": 4,
+   "hp": 4,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/4。在本局对战中，你每弃掉一张牌，便拥有+4/+4（无论本随从在哪）。",
+   "text_zh": "[1枚时光标记] 4/4。在本局对战中，你每弃掉一张牌，便拥有+4/+4（无论本随从在哪）。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S014",
+   "golden": "BG37_TW_S014_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲公爵",
+   "name_zh": "时空扭曲公爵",
+   "tier": 3,
+   "atk": 8,
+   "hp": 8,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/4。在本局对战中，你每弃掉一张牌，便拥有+4/+4（无论本随从在哪）。",
+   "text_zh": "[1枚时光标记] 4/4。在本局对战中，你每弃掉一张牌，便拥有+4/+4（无论本随从在哪）。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S014_G",
+   "golden": "",
+   "normal": "BG37_TW_S014"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲水果商贩",
+   "name_zh": "时空扭曲水果商贩",
+   "tier": 3,
+   "atk": 6,
+   "hp": 6,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 6/6。发动（0）：获取3张香蕉果盘。",
+   "text_zh": "[1枚时光标记] 6/6。发动（0）：获取3张香蕉果盘。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S015",
+   "golden": "BG37_TW_S015_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲水果商贩",
+   "name_zh": "时空扭曲水果商贩",
+   "tier": 3,
+   "atk": 12,
+   "hp": 12,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 6/6。发动（0）：获取3张香蕉果盘。",
+   "text_zh": "[1枚时光标记] 6/6。发动（0）：获取3张香蕉果盘。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S015_G",
+   "golden": "",
+   "normal": "BG37_TW_S015"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲盗墓贼",
+   "name_zh": "时空扭曲盗墓贼",
+   "tier": 3,
+   "atk": 4,
+   "hp": 6,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/6。发动（0）：消灭另一个友方随从。直到下回合，获得“亡语：召唤该随从”。",
+   "text_zh": "[1枚时光标记] 4/6。发动（0）：消灭另一个友方随从。直到下回合，获得“亡语：召唤该随从”。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S016",
+   "golden": "BG37_TW_S016_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲盗墓贼",
+   "name_zh": "时空扭曲盗墓贼",
+   "tier": 3,
+   "atk": 8,
+   "hp": 12,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/6。发动（0）：消灭另一个友方随从。直到下回合，获得“亡语：召唤该随从”。",
+   "text_zh": "[1枚时光标记] 4/6。发动（0）：消灭另一个友方随从。直到下回合，获得“亡语：召唤该随从”。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S016_G",
+   "golden": "",
+   "normal": "BG37_TW_S016"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲福尔摩斯",
+   "name_zh": "时空扭曲福尔摩斯",
+   "tier": 3,
+   "atk": 4,
+   "hp": 4,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/4。发动（0）：猜中来自你下一个对手战队的随从，获取一张该随从的复制。",
+   "text_zh": "[1枚时光标记] 4/4。发动（0）：猜中来自你下一个对手战队的随从，获取一张该随从的复制。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S017",
+   "golden": "BG37_TW_S017_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲福尔摩斯",
+   "name_zh": "时空扭曲福尔摩斯",
+   "tier": 3,
+   "atk": 8,
+   "hp": 8,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/4。发动（0）：猜中来自你下一个对手战队的随从，获取一张该随从的复制。",
+   "text_zh": "[1枚时光标记] 4/4。发动（0）：猜中来自你下一个对手战队的随从，获取一张该随从的复制。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S017_G",
+   "golden": "",
+   "normal": "BG37_TW_S017"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲米罗克",
+   "name_zh": "时空扭曲米罗克",
+   "tier": 3,
+   "atk": 3,
+   "hp": 6,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 3/6。发动（4）：发现一张来自小型时空扭曲的消耗为（2）的随从牌。",
+   "text_zh": "[2枚时光标记] 3/6。发动（4）：发现一张来自小型时空扭曲的消耗为（2）的随从牌。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S018",
+   "golden": "BG37_TW_S018_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲米罗克",
+   "name_zh": "时空扭曲米罗克",
+   "tier": 3,
+   "atk": 6,
+   "hp": 12,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 3/6。发动（4）：发现一张来自小型时空扭曲的消耗为（2）的随从牌。",
+   "text_zh": "[2枚时光标记] 3/6。发动（4）：发现一张来自小型时空扭曲的消耗为（2）的随从牌。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S018_G",
+   "golden": "",
+   "normal": "BG37_TW_S018"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲健身肌器人",
+   "name_zh": "时空扭曲健身肌器人",
+   "tier": 3,
+   "atk": 4,
+   "hp": 4,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "MAGNETIC"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/4。使命：对本随从磁力吸附3个机械即可使本随从属性值翻倍。（还剩3张！）",
+   "text_zh": "[1枚时光标记] 4/4。使命：对本随从磁力吸附3个机械即可使本随从属性值翻倍。（还剩3张！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S019",
+   "golden": "BG37_TW_S019_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲健身肌器人",
+   "name_zh": "时空扭曲健身肌器人",
+   "tier": 3,
+   "atk": 8,
+   "hp": 8,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "MAGNETIC"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/4。使命：对本随从磁力吸附3个机械即可使本随从属性值翻倍。（还剩3张！）",
+   "text_zh": "[1枚时光标记] 4/4。使命：对本随从磁力吸附3个机械即可使本随从属性值翻倍。（还剩3张！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S019_G",
+   "golden": "",
+   "normal": "BG37_TW_S019"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲真菌学家",
+   "name_zh": "时空扭曲真菌学家",
+   "tier": 3,
+   "atk": 5,
+   "hp": 7,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 5/7。发动（1）：发现一张酒馆法术牌，获取一张1/1的鱼人并教会它该法术。",
+   "text_zh": "[2枚时光标记] 5/7。发动（1）：发现一张酒馆法术牌，获取一张1/1的鱼人并教会它该法术。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S020",
+   "golden": "BG37_TW_S020_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲真菌学家",
+   "name_zh": "时空扭曲真菌学家",
+   "tier": 3,
+   "atk": 10,
+   "hp": 14,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 5/7。发动（1）：发现一张酒馆法术牌，获取一张1/1的鱼人并教会它该法术。",
+   "text_zh": "[2枚时光标记] 5/7。发动（1）：发现一张酒馆法术牌，获取一张1/1的鱼人并教会它该法术。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S020_G",
+   "golden": "",
+   "normal": "BG37_TW_S020"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲通灵师",
+   "name_zh": "时空扭曲通灵师",
+   "tier": 3,
+   "atk": 4,
+   "hp": 2,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "REBORN"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/2。复生。发动（0）：弃掉一张牌，使你最左边的畸变怪获得复生。",
+   "text_zh": "[1枚时光标记] 4/2。复生。发动（0）：弃掉一张牌，使你最左边的畸变怪获得复生。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S021",
+   "golden": "BG37_TW_S021_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲通灵师",
+   "name_zh": "时空扭曲通灵师",
+   "tier": 3,
+   "atk": 8,
+   "hp": 4,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "REBORN"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/2。复生。发动（0）：弃掉一张牌，使你最左边的畸变怪获得复生。",
+   "text_zh": "[1枚时光标记] 4/2。复生。发动（0）：弃掉一张牌，使你最左边的畸变怪获得复生。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S021_G",
+   "golden": "",
+   "normal": "BG37_TW_S021"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲喷涌元素",
+   "name_zh": "时空扭曲喷涌元素",
+   "tier": 3,
+   "atk": 6,
+   "hp": 6,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 6/6。每当你使用一张元素牌，随机对其施放一个元素祈咒。",
+   "text_zh": "[2枚时光标记] 6/6。每当你使用一张元素牌，随机对其施放一个元素祈咒。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S022",
+   "golden": "BG37_TW_S022_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲喷涌元素",
+   "name_zh": "时空扭曲喷涌元素",
+   "tier": 3,
+   "atk": 12,
+   "hp": 12,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 6/6。每当你使用一张元素牌，随机对其施放一个元素祈咒。",
+   "text_zh": "[2枚时光标记] 6/6。每当你使用一张元素牌，随机对其施放一个元素祈咒。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S022_G",
+   "golden": "",
+   "normal": "BG37_TW_S022"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲挑食魔犬",
+   "name_zh": "时空扭曲挑食魔犬",
+   "tier": 3,
+   "atk": 3,
+   "hp": 3,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 3/3。发动（0）：选择酒馆里的一个随从，吞食该随从并获得其额外关键词和属性值。",
+   "text_zh": "[2枚时光标记] 3/3。发动（0）：选择酒馆里的一个随从，吞食该随从并获得其额外关键词和属性值。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S023",
+   "golden": "BG37_TW_S023_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲挑食魔犬",
+   "name_zh": "时空扭曲挑食魔犬",
+   "tier": 3,
+   "atk": 6,
+   "hp": 6,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 3/3。发动（0）：选择酒馆里的一个随从，吞食该随从并获得其额外关键词和属性值。",
+   "text_zh": "[2枚时光标记] 3/3。发动（0）：选择酒馆里的一个随从，吞食该随从并获得其额外关键词和属性值。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S023_G",
+   "golden": "",
+   "normal": "BG37_TW_S023"
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "时空扭曲招财小猪",
+   "name_zh": "时空扭曲招财小猪",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 获得2枚铸币。（每回合都会升级！）",
+   "text_zh": "[1枚时光标记] 获得2枚铸币。（每回合都会升级！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S024",
+   "golden": "BG37_TW_S024_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "时空扭曲招财小猪",
+   "name_zh": "时空扭曲招财小猪",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 获得2枚铸币。（每回合都会升级！）",
+   "text_zh": "[1枚时光标记] 获得2枚铸币。（每回合都会升级！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S024_G",
+   "golden": "",
+   "normal": "BG37_TW_S024"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲野猪预言者",
+   "name_zh": "时空扭曲野猪预言者",
+   "tier": 3,
+   "atk": 4,
+   "hp": 8,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "TAUNT"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/8。嘲讽。在你使用一张野猪人后，获取一张鲜血宝石，并对本随从使用一张。",
+   "text_zh": "[1枚时光标记] 4/8。嘲讽。在你使用一张野猪人后，获取一张鲜血宝石，并对本随从使用一张。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S025",
+   "golden": "BG37_TW_S025_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲野猪预言者",
+   "name_zh": "时空扭曲野猪预言者",
+   "tier": 3,
+   "atk": 8,
+   "hp": 16,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "TAUNT"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/8。嘲讽。在你使用一张野猪人后，获取一张鲜血宝石，并对本随从使用一张。",
+   "text_zh": "[1枚时光标记] 4/8。嘲讽。在你使用一张野猪人后，获取一张鲜血宝石，并对本随从使用一张。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S025_G",
+   "golden": "",
+   "normal": "BG37_TW_S025"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲清理机器人",
+   "name_zh": "时空扭曲清理机器人",
+   "tier": 3,
+   "atk": 8,
+   "hp": 10,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "MAGNETIC"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 8/10。当你出售本随从，获取一张具有本随从额外关键词和属性值的磁力卫星。",
+   "text_zh": "[2枚时光标记] 8/10。当你出售本随从，获取一张具有本随从额外关键词和属性值的磁力卫星。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S026",
+   "golden": "BG37_TW_S026_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲清理机器人",
+   "name_zh": "时空扭曲清理机器人",
+   "tier": 3,
+   "atk": 16,
+   "hp": 20,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "MAGNETIC"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 8/10。当你出售本随从，获取一张具有本随从额外关键词和属性值的磁力卫星。",
+   "text_zh": "[2枚时光标记] 8/10。当你出售本随从，获取一张具有本随从额外关键词和属性值的磁力卫星。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S026_G",
+   "golden": "",
+   "normal": "BG37_TW_S026"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲反射工程师",
+   "name_zh": "时空扭曲反射工程师",
+   "tier": 3,
+   "atk": 7,
+   "hp": 7,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 7/7。在你对一个友方随从施放酒馆法术后，本随从对其左边的随从施放该法术。",
+   "text_zh": "[1枚时光标记] 7/7。在你对一个友方随从施放酒馆法术后，本随从对其左边的随从施放该法术。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S027",
+   "golden": "BG37_TW_S027_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲反射工程师",
+   "name_zh": "时空扭曲反射工程师",
+   "tier": 3,
+   "atk": 14,
+   "hp": 14,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 7/7。在你对一个友方随从施放酒馆法术后，本随从对其左边的随从施放该法术。",
+   "text_zh": "[1枚时光标记] 7/7。在你对一个友方随从施放酒馆法术后，本随从对其左边的随从施放该法术。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S027_G",
+   "golden": "",
+   "normal": "BG37_TW_S027"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲混响幼龙",
+   "name_zh": "时空扭曲混响幼龙",
+   "tier": 3,
+   "atk": 4,
+   "hp": 4,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 4/4。发动（0）：对本随从和另一个友方随从施放回响咆哮。",
+   "text_zh": "[2枚时光标记] 4/4。发动（0）：对本随从和另一个友方随从施放回响咆哮。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S028",
+   "golden": "BG37_TW_S028_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲混响幼龙",
+   "name_zh": "时空扭曲混响幼龙",
+   "tier": 3,
+   "atk": 8,
+   "hp": 8,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 4/4。发动（0）：对本随从和另一个友方随从施放回响咆哮。",
+   "text_zh": "[2枚时光标记] 4/4。发动（0）：对本随从和另一个友方随从施放回响咆哮。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S028_G",
+   "golden": "",
+   "normal": "BG37_TW_S028"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲腐质",
+   "name_zh": "时空扭曲腐质",
+   "tier": 3,
+   "atk": 5,
+   "hp": 6,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 5/6。在你对本随从施放法术后，获取一张成长软泥怪。（每回合限2次。）",
+   "text_zh": "[2枚时光标记] 5/6。在你对本随从施放法术后，获取一张成长软泥怪。（每回合限2次。）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S029",
+   "golden": "BG37_TW_S029_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲腐质",
+   "name_zh": "时空扭曲腐质",
+   "tier": 3,
+   "atk": 10,
+   "hp": 12,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 5/6。在你对本随从施放法术后，获取一张成长软泥怪。（每回合限2次。）",
+   "text_zh": "[2枚时光标记] 5/6。在你对本随从施放法术后，获取一张成长软泥怪。（每回合限2次。）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S029_G",
+   "golden": "",
+   "normal": "BG37_TW_S029"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲双头飞龙",
+   "name_zh": "时空扭曲双头飞龙",
+   "tier": 3,
+   "atk": 6,
+   "hp": 4,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "TAUNT",
+    "DEATHRATTLE",
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 6/4。嘲讽。亡语：触发邻近随从的战吼。",
+   "text_zh": "[1枚时光标记] 6/4。嘲讽。亡语：触发邻近随从的战吼。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S030",
+   "golden": "BG37_TW_S030_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲双头飞龙",
+   "name_zh": "时空扭曲双头飞龙",
+   "tier": 3,
+   "atk": 12,
+   "hp": 8,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "TAUNT",
+    "DEATHRATTLE",
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 6/4。嘲讽。亡语：触发邻近随从的战吼。",
+   "text_zh": "[1枚时光标记] 6/4。嘲讽。亡语：触发邻近随从的战吼。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S030_G",
+   "golden": "",
+   "normal": "BG37_TW_S030"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲废料铁匠",
+   "name_zh": "时空扭曲废料铁匠",
+   "tier": 3,
+   "atk": 7,
+   "hp": 3,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "QUILBOAR"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD",
+    "TAUNT",
+    "REBORN",
+    "DEATHRATTLE",
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 7/3。战吼，亡语：获取一张能使野猪人获得嘲讽，圣盾或复生的鲜血宝石。",
+   "text_zh": "[1枚时光标记] 7/3。战吼，亡语：获取一张能使野猪人获得嘲讽，圣盾或复生的鲜血宝石。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S031",
+   "golden": "BG37_TW_S031_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲废料铁匠",
+   "name_zh": "时空扭曲废料铁匠",
+   "tier": 3,
+   "atk": 14,
+   "hp": 6,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "QUILBOAR"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD",
+    "TAUNT",
+    "REBORN",
+    "DEATHRATTLE",
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 7/3。战吼，亡语：获取一张能使野猪人获得嘲讽，圣盾或复生的鲜血宝石。",
+   "text_zh": "[1枚时光标记] 7/3。战吼，亡语：获取一张能使野猪人获得嘲讽，圣盾或复生的鲜血宝石。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S031_G",
+   "golden": "",
+   "normal": "BG37_TW_S031"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲士兵",
+   "name_zh": "时空扭曲士兵",
+   "tier": 3,
+   "atk": 4,
+   "hp": 6,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/6。每当本随从获得属性值，使你的神明获得等量属性值。",
+   "text_zh": "[1枚时光标记] 4/6。每当本随从获得属性值，使你的神明获得等量属性值。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S032",
+   "golden": "BG37_TW_S032_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲士兵",
+   "name_zh": "时空扭曲士兵",
+   "tier": 3,
+   "atk": 8,
+   "hp": 12,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/6。每当本随从获得属性值，使你的神明获得等量属性值。",
+   "text_zh": "[1枚时光标记] 4/6。每当本随从获得属性值，使你的神明获得等量属性值。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S032_G",
+   "golden": "",
+   "normal": "BG37_TW_S032"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲高级侦查员",
+   "name_zh": "时空扭曲高级侦查员",
+   "tier": 3,
+   "atk": 7,
+   "hp": 7,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 7/7。当你出售本随从时，发现一张具有黑暗之赐的等级2的随从牌。（每回合都会提升！）",
+   "text_zh": "[2枚时光标记] 7/7。当你出售本随从时，发现一张具有黑暗之赐的等级2的随从牌。（每回合都会提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S033",
+   "golden": "BG37_TW_S033_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲高级侦查员",
+   "name_zh": "时空扭曲高级侦查员",
+   "tier": 3,
+   "atk": 14,
+   "hp": 14,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 7/7。当你出售本随从时，发现一张具有黑暗之赐的等级2的随从牌。（每回合都会提升！）",
+   "text_zh": "[2枚时光标记] 7/7。当你出售本随从时，发现一张具有黑暗之赐的等级2的随从牌。（每回合都会提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S033_G",
+   "golden": "",
+   "normal": "BG37_TW_S033"
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "时空扭曲位面望远镜",
+   "name_zh": "时空扭曲位面望远镜",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 发现一张具有黑暗之赐的你多数随从的类型的随从。",
+   "text_zh": "[2枚时光标记] 发现一张具有黑暗之赐的你多数随从的类型的随从。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S034",
+   "golden": "BG37_TW_S034_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "时空扭曲位面望远镜",
+   "name_zh": "时空扭曲位面望远镜",
+   "tier": 3,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 发现一张具有黑暗之赐的你多数随从的类型的随从。",
+   "text_zh": "[2枚时光标记] 发现一张具有黑暗之赐的你多数随从的类型的随从。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S034_G",
+   "golden": "",
+   "normal": "BG37_TW_S034"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲暮光截击飞龙",
+   "name_zh": "时空扭曲暮光截击飞龙",
+   "tier": 3,
+   "atk": 6,
+   "hp": 8,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 6/8。在你的回合结束时，随机获取一张多彩幼龙并触发其战吼。",
+   "text_zh": "[1枚时光标记] 6/8。在你的回合结束时，随机获取一张多彩幼龙并触发其战吼。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S035",
+   "golden": "BG37_TW_S035_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲暮光截击飞龙",
+   "name_zh": "时空扭曲暮光截击飞龙",
+   "tier": 3,
+   "atk": 12,
+   "hp": 16,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 6/8。在你的回合结束时，随机获取一张多彩幼龙并触发其战吼。",
+   "text_zh": "[1枚时光标记] 6/8。在你的回合结束时，随机获取一张多彩幼龙并触发其战吼。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S035_G",
+   "golden": "",
+   "normal": "BG37_TW_S035"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲增生体",
+   "name_zh": "时空扭曲增生体",
+   "tier": 3,
+   "atk": 2,
+   "hp": 8,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 2/8。每当你弃掉一张随从牌，获得其额外关键词和属性值。",
+   "text_zh": "[2枚时光标记] 2/8。每当你弃掉一张随从牌，获得其额外关键词和属性值。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S036",
+   "golden": "BG37_TW_S036_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲增生体",
+   "name_zh": "时空扭曲增生体",
+   "tier": 3,
+   "atk": 4,
+   "hp": 16,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 2/8。每当你弃掉一张随从牌，获得其额外关键词和属性值。",
+   "text_zh": "[2枚时光标记] 2/8。每当你弃掉一张随从牌，获得其额外关键词和属性值。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S036_G",
+   "golden": "",
+   "normal": "BG37_TW_S036"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲摧心怪",
+   "name_zh": "时空扭曲摧心怪",
+   "tier": 3,
+   "atk": 3,
+   "hp": 5,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 3/5。发动（1）：随机获取3张酒馆法术牌，在你施放其中一个后，弃掉其余的。",
+   "text_zh": "[1枚时光标记] 3/5。发动（1）：随机获取3张酒馆法术牌，在你施放其中一个后，弃掉其余的。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S037",
+   "golden": "BG37_TW_S037_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲摧心怪",
+   "name_zh": "时空扭曲摧心怪",
+   "tier": 3,
+   "atk": 6,
+   "hp": 10,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 3/5。发动（1）：随机获取3张酒馆法术牌，在你施放其中一个后，弃掉其余的。",
+   "text_zh": "[1枚时光标记] 3/5。发动（1）：随机获取3张酒馆法术牌，在你施放其中一个后，弃掉其余的。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_S037_G",
+   "golden": "",
+   "normal": "BG37_TW_S037"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲融合巨怪",
+   "name_zh": "时空扭曲融合巨怪",
+   "tier": 5,
+   "atk": 8,
+   "hp": 8,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "ALL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD",
+    "TAUNT",
+    "WINDFURY",
+    "POISONOUS",
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 8/8。圣盾。嘲讽。风怒。烈毒。亡语：召唤两个1/1的植物。",
+   "text_zh": "[2枚时光标记] 8/8。圣盾。嘲讽。风怒。烈毒。亡语：召唤两个1/1的植物。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L001",
+   "golden": "BG37_TW_L001_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲融合巨怪",
+   "name_zh": "时空扭曲融合巨怪",
+   "tier": 5,
+   "atk": 16,
+   "hp": 16,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "ALL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD",
+    "TAUNT",
+    "WINDFURY",
+    "POISONOUS",
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 8/8。圣盾。嘲讽。风怒。烈毒。亡语：召唤两个1/1的植物。",
+   "text_zh": "[2枚时光标记] 8/8。圣盾。嘲讽。风怒。烈毒。亡语：召唤两个1/1的植物。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L001_G",
+   "golden": "",
+   "normal": "BG37_TW_L001"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲随从滚球",
+   "name_zh": "时空扭曲随从滚球",
+   "tier": 5,
+   "atk": 10,
+   "hp": 10,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "ALL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 10/10。发动（3）：选择一个不同的友方随从，使其获得本随从的属性值。",
+   "text_zh": "[2枚时光标记] 10/10。发动（3）：选择一个不同的友方随从，使其获得本随从的属性值。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L002",
+   "golden": "BG37_TW_L002_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲随从滚球",
+   "name_zh": "时空扭曲随从滚球",
+   "tier": 5,
+   "atk": 20,
+   "hp": 20,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "ALL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 10/10。发动（3）：选择一个不同的友方随从，使其获得本随从的属性值。",
+   "text_zh": "[2枚时光标记] 10/10。发动（3）：选择一个不同的友方随从，使其获得本随从的属性值。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L002_G",
+   "golden": "",
+   "normal": "BG37_TW_L002"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲青铜门卫",
+   "name_zh": "时空扭曲青铜门卫",
+   "tier": 5,
+   "atk": 1,
+   "hp": 20,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "MAGNETIC",
+    "RUGGED"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 1/20。磁力。坚韧",
+   "text_zh": "[1枚时光标记] 1/20。磁力。坚韧",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L003",
+   "golden": "BG37_TW_L003_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲青铜门卫",
+   "name_zh": "时空扭曲青铜门卫",
+   "tier": 5,
+   "atk": 2,
+   "hp": 40,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "MAGNETIC",
+    "RUGGED"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 1/20。磁力。坚韧",
+   "text_zh": "[1枚时光标记] 1/20。磁力。坚韧",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L003_G",
+   "golden": "",
+   "normal": "BG37_TW_L003"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲泡泡机器人",
+   "name_zh": "时空扭曲泡泡机器人",
+   "tier": 5,
+   "atk": 3,
+   "hp": 8,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 3/8。战斗开始时：使相邻的随从获得圣盾。如果相邻随从已有圣盾，该圣盾多承受2次伤害才会破灭。",
+   "text_zh": "[2枚时光标记] 3/8。战斗开始时：使相邻的随从获得圣盾。如果相邻随从已有圣盾，该圣盾多承受2次伤害才会破灭。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L004",
+   "golden": "BG37_TW_L004_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲泡泡机器人",
+   "name_zh": "时空扭曲泡泡机器人",
+   "tier": 5,
+   "atk": 6,
+   "hp": 16,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 3/8。战斗开始时：使相邻的随从获得圣盾。如果相邻随从已有圣盾，该圣盾多承受2次伤害才会破灭。",
+   "text_zh": "[2枚时光标记] 3/8。战斗开始时：使相邻的随从获得圣盾。如果相邻随从已有圣盾，该圣盾多承受2次伤害才会破灭。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L004_G",
+   "golden": "",
+   "normal": "BG37_TW_L004"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲啮笼鼠",
+   "name_zh": "时空扭曲啮笼鼠",
+   "tier": 5,
+   "atk": 4,
+   "hp": 12,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 4/12。每当另一只友方野兽攻击时，施放戈德林的祝福。",
+   "text_zh": "[2枚时光标记] 4/12。每当另一只友方野兽攻击时，施放戈德林的祝福。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L005",
+   "golden": "BG37_TW_L005_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲啮笼鼠",
+   "name_zh": "时空扭曲啮笼鼠",
+   "tier": 5,
+   "atk": 8,
+   "hp": 24,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 4/12。每当另一只友方野兽攻击时，施放戈德林的祝福。",
+   "text_zh": "[2枚时光标记] 4/12。每当另一只友方野兽攻击时，施放戈德林的祝福。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L005_G",
+   "golden": "",
+   "normal": "BG37_TW_L005"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲废铁残械",
+   "name_zh": "时空扭曲废铁残械",
+   "tier": 5,
+   "atk": 6,
+   "hp": 8,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "MAGNETIC"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 6/8。发动（2）：发现3张磁力机械牌。",
+   "text_zh": "[1枚时光标记] 6/8。发动（2）：发现3张磁力机械牌。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L006",
+   "golden": "BG37_TW_L006_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲废铁残械",
+   "name_zh": "时空扭曲废铁残械",
+   "tier": 5,
+   "atk": 12,
+   "hp": 16,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "MAGNETIC"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 6/8。发动（2）：发现3张磁力机械牌。",
+   "text_zh": "[1枚时光标记] 6/8。发动（2）：发现3张磁力机械牌。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L006_G",
+   "golden": "",
+   "normal": "BG37_TW_L006"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲前台礼宾",
+   "name_zh": "时空扭曲前台礼宾",
+   "tier": 5,
+   "atk": 5,
+   "hp": 7,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 5/7。使随从获得属性值的酒馆法术消耗的铸币减少（1）枚。",
+   "text_zh": "[1枚时光标记] 5/7。使随从获得属性值的酒馆法术消耗的铸币减少（1）枚。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L007",
+   "golden": "BG37_TW_L007_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲前台礼宾",
+   "name_zh": "时空扭曲前台礼宾",
+   "tier": 5,
+   "atk": 10,
+   "hp": 14,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 5/7。使随从获得属性值的酒馆法术消耗的铸币减少（1）枚。",
+   "text_zh": "[1枚时光标记] 5/7。使随从获得属性值的酒馆法术消耗的铸币减少（1）枚。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L007_G",
+   "golden": "",
+   "normal": "BG37_TW_L007"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲转化者",
+   "name_zh": "时空扭曲转化者",
+   "tier": 5,
+   "atk": 7,
+   "hp": 5,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 7/5。亡语：使你的神明获得+4/+4。（在本局对战中你每弃掉一张牌都会提升！）",
+   "text_zh": "[1枚时光标记] 7/5。亡语：使你的神明获得+4/+4。（在本局对战中你每弃掉一张牌都会提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L008",
+   "golden": "BG37_TW_L008_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲转化者",
+   "name_zh": "时空扭曲转化者",
+   "tier": 5,
+   "atk": 14,
+   "hp": 10,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 7/5。亡语：使你的神明获得+4/+4。（在本局对战中你每弃掉一张牌都会提升！）",
+   "text_zh": "[1枚时光标记] 7/5。亡语：使你的神明获得+4/+4。（在本局对战中你每弃掉一张牌都会提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L008_G",
+   "golden": "",
+   "normal": "BG37_TW_L008"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲投递员",
+   "name_zh": "时空扭曲投递员",
+   "tier": 5,
+   "atk": 4,
+   "hp": 9,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/9。发动（2）：发现一个等级4的金色随从。",
+   "text_zh": "[1枚时光标记] 4/9。发动（2）：发现一个等级4的金色随从。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L009",
+   "golden": "BG37_TW_L009_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲投递员",
+   "name_zh": "时空扭曲投递员",
+   "tier": 5,
+   "atk": 8,
+   "hp": 18,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/9。发动（2）：发现一个等级4的金色随从。",
+   "text_zh": "[1枚时光标记] 4/9。发动（2）：发现一个等级4的金色随从。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L009_G",
+   "golden": "",
+   "normal": "BG37_TW_L009"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲坚忍野猪",
+   "name_zh": "时空扭曲坚忍野猪",
+   "tier": 5,
+   "atk": 5,
+   "hp": 9,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "RUGGED"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 5/9。在你对随从使用鲜血宝石后，直到下回合，使其获得坚韧。（每回合限3次。）",
+   "text_zh": "[2枚时光标记] 5/9。在你对随从使用鲜血宝石后，直到下回合，使其获得坚韧。（每回合限3次。）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L010",
+   "golden": "BG37_TW_L010_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲坚忍野猪",
+   "name_zh": "时空扭曲坚忍野猪",
+   "tier": 5,
+   "atk": 10,
+   "hp": 18,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "RUGGED"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 5/9。在你对随从使用鲜血宝石后，直到下回合，使其获得坚韧。（每回合限3次。）",
+   "text_zh": "[2枚时光标记] 5/9。在你对随从使用鲜血宝石后，直到下回合，使其获得坚韧。（每回合限3次。）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L010_G",
+   "golden": "",
+   "normal": "BG37_TW_L010"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲高效机师",
+   "name_zh": "时空扭曲高效机师",
+   "tier": 5,
+   "atk": 8,
+   "hp": 10,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 8/10。发动（3）：触发所有友方回合结束效果。",
+   "text_zh": "[2枚时光标记] 8/10。发动（3）：触发所有友方回合结束效果。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L011",
+   "golden": "BG37_TW_L011_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲高效机师",
+   "name_zh": "时空扭曲高效机师",
+   "tier": 5,
+   "atk": 16,
+   "hp": 20,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 8/10。发动（3）：触发所有友方回合结束效果。",
+   "text_zh": "[2枚时光标记] 8/10。发动（3）：触发所有友方回合结束效果。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L011_G",
+   "golden": "",
+   "normal": "BG37_TW_L011"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲苟拉斯之眼",
+   "name_zh": "时空扭曲苟拉斯之眼",
+   "tier": 5,
+   "atk": 1,
+   "hp": 1,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 1/1。战斗开始时：获得你的神明的属性值。",
+   "text_zh": "[2枚时光标记] 1/1。战斗开始时：获得你的神明的属性值。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L012",
+   "golden": "BG37_TW_L012_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲苟拉斯之眼",
+   "name_zh": "时空扭曲苟拉斯之眼",
+   "tier": 5,
+   "atk": 2,
+   "hp": 2,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 1/1。战斗开始时：获得你的神明的属性值。",
+   "text_zh": "[2枚时光标记] 1/1。战斗开始时：获得你的神明的属性值。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L012_G",
+   "golden": "",
+   "normal": "BG37_TW_L012"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲獠牙队长",
+   "name_zh": "时空扭曲獠牙队长",
+   "tier": 5,
+   "atk": 9,
+   "hp": 6,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "QUILBOAR"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 9/6。每当你花掉5枚铸币，本随从对你的所有野猪人各施放一张鲜血宝石。（还剩5枚！）",
+   "text_zh": "[1枚时光标记] 9/6。每当你花掉5枚铸币，本随从对你的所有野猪人各施放一张鲜血宝石。（还剩5枚！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L013",
+   "golden": "BG37_TW_L013_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲獠牙队长",
+   "name_zh": "时空扭曲獠牙队长",
+   "tier": 5,
+   "atk": 18,
+   "hp": 12,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "QUILBOAR"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 9/6。每当你花掉5枚铸币，本随从对你的所有野猪人各施放一张鲜血宝石。（还剩5枚！）",
+   "text_zh": "[1枚时光标记] 9/6。每当你花掉5枚铸币，本随从对你的所有野猪人各施放一张鲜血宝石。（还剩5枚！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L013_G",
+   "golden": "",
+   "normal": "BG37_TW_L013"
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "时空扭曲梦魇供能",
+   "name_zh": "时空扭曲梦魇供能",
+   "tier": 5,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记]发现两张具有黑暗之赐的等级6的随从牌。",
+   "text_zh": "[1枚时光标记]发现两张具有黑暗之赐的等级6的随从牌。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L014",
+   "golden": "BG37_TW_L014_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "时空扭曲梦魇供能",
+   "name_zh": "时空扭曲梦魇供能",
+   "tier": 5,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记]发现两张具有黑暗之赐的等级6的随从牌。",
+   "text_zh": "[1枚时光标记]发现两张具有黑暗之赐的等级6的随从牌。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L014_G",
+   "golden": "",
+   "normal": "BG37_TW_L014"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲未来的斗士",
+   "name_zh": "时空扭曲未来的斗士",
+   "tier": 5,
+   "atk": 6,
+   "hp": 6,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 6/6。战吼随从消耗的铸币减少（1）枚。",
+   "text_zh": "[2枚时光标记] 6/6。战吼随从消耗的铸币减少（1）枚。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L015",
+   "golden": "BG37_TW_L015_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲未来的斗士",
+   "name_zh": "时空扭曲未来的斗士",
+   "tier": 5,
+   "atk": 12,
+   "hp": 12,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 6/6。战吼随从消耗的铸币减少（1）枚。",
+   "text_zh": "[2枚时光标记] 6/6。战吼随从消耗的铸币减少（1）枚。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L015_G",
+   "golden": "",
+   "normal": "BG37_TW_L015"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲宝石走私商",
+   "name_zh": "时空扭曲宝石走私商",
+   "tier": 5,
+   "atk": 6,
+   "hp": 6,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "QUILBOAR"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 6/6。战吼，发动（0）：本随从对你的所有其他随从各使用2张鲜血宝石。",
+   "text_zh": "[2枚时光标记] 6/6。战吼，发动（0）：本随从对你的所有其他随从各使用2张鲜血宝石。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L016",
+   "golden": "BG37_TW_L016_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲宝石走私商",
+   "name_zh": "时空扭曲宝石走私商",
+   "tier": 5,
+   "atk": 12,
+   "hp": 12,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "QUILBOAR"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 6/6。战吼，发动（0）：本随从对你的所有其他随从各使用2张鲜血宝石。",
+   "text_zh": "[2枚时光标记] 6/6。战吼，发动（0）：本随从对你的所有其他随从各使用2张鲜血宝石。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L016_G",
+   "golden": "",
+   "normal": "BG37_TW_L016"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲强光护卫",
+   "name_zh": "时空扭曲强光护卫",
+   "tier": 5,
+   "atk": 7,
+   "hp": 7,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 7/7。圣盾。在一个友方圣盾防止伤害后，获得与伤害等量的攻击力。",
+   "text_zh": "[1枚时光标记] 7/7。圣盾。在一个友方圣盾防止伤害后，获得与伤害等量的攻击力。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L017",
+   "golden": "BG37_TW_L017_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲强光护卫",
+   "name_zh": "时空扭曲强光护卫",
+   "tier": 5,
+   "atk": 14,
+   "hp": 14,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 7/7。圣盾。在一个友方圣盾防止伤害后，获得与伤害等量的攻击力。",
+   "text_zh": "[1枚时光标记] 7/7。圣盾。在一个友方圣盾防止伤害后，获得与伤害等量的攻击力。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L017_G",
+   "golden": "",
+   "normal": "BG37_TW_L017"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲哈霍兰",
+   "name_zh": "时空扭曲哈霍兰",
+   "tier": 5,
+   "atk": 8,
+   "hp": 9,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE",
+    "BACON_RALLY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 8/9。每当你使用一张亡语或进击随从牌，触发其亡语和进击效果。",
+   "text_zh": "[1枚时光标记] 8/9。每当你使用一张亡语或进击随从牌，触发其亡语和进击效果。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L018",
+   "golden": "BG37_TW_L018_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲哈霍兰",
+   "name_zh": "时空扭曲哈霍兰",
+   "tier": 5,
+   "atk": 16,
+   "hp": 18,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE",
+    "BACON_RALLY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 8/9。每当你使用一张亡语或进击随从牌，触发其亡语和进击效果。",
+   "text_zh": "[1枚时光标记] 8/9。每当你使用一张亡语或进击随从牌，触发其亡语和进击效果。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L018_G",
+   "golden": "",
+   "normal": "BG37_TW_L018"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲克熙尔",
+   "name_zh": "时空扭曲克熙尔",
+   "tier": 5,
+   "atk": 6,
+   "hp": 7,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 6/7。发动（0）：弃掉你的所有手牌。每弃掉一张，使你的随从获得+5/+5。",
+   "text_zh": "[2枚时光标记] 6/7。发动（0）：弃掉你的所有手牌。每弃掉一张，使你的随从获得+5/+5。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L019",
+   "golden": "BG37_TW_L019_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲克熙尔",
+   "name_zh": "时空扭曲克熙尔",
+   "tier": 5,
+   "atk": 12,
+   "hp": 14,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 6/7。发动（0）：弃掉你的所有手牌。每弃掉一张，使你的随从获得+5/+5。",
+   "text_zh": "[2枚时光标记] 6/7。发动（0）：弃掉你的所有手牌。每弃掉一张，使你的随从获得+5/+5。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L019_G",
+   "golden": "",
+   "normal": "BG37_TW_L019"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲失落之城掠夺者",
+   "name_zh": "时空扭曲失落之城掠夺者",
+   "tier": 5,
+   "atk": 6,
+   "hp": 10,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "PIRATE"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 6/10。酒馆中等级2及以下的随从被替换为悬赏令。",
+   "text_zh": "[2枚时光标记] 6/10。酒馆中等级2及以下的随从被替换为悬赏令。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L020",
+   "golden": "BG37_TW_L020_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲失落之城掠夺者",
+   "name_zh": "时空扭曲失落之城掠夺者",
+   "tier": 5,
+   "atk": 12,
+   "hp": 20,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "PIRATE"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 6/10。酒馆中等级2及以下的随从被替换为悬赏令。",
+   "text_zh": "[2枚时光标记] 6/10。酒馆中等级2及以下的随从被替换为悬赏令。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L020_G",
+   "golden": "",
+   "normal": "BG37_TW_L020"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲机鱼圣者",
+   "name_zh": "时空扭曲机鱼圣者",
+   "tier": 5,
+   "atk": 12,
+   "hp": 5,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 12/5。圣盾。在一个不同的友方随从失去圣盾后，获得圣盾。",
+   "text_zh": "[1枚时光标记] 12/5。圣盾。在一个不同的友方随从失去圣盾后，获得圣盾。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L021",
+   "golden": "BG37_TW_L021_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲机鱼圣者",
+   "name_zh": "时空扭曲机鱼圣者",
+   "tier": 5,
+   "atk": 24,
+   "hp": 10,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "MECHANICAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 12/5。圣盾。在一个不同的友方随从失去圣盾后，获得圣盾。",
+   "text_zh": "[1枚时光标记] 12/5。圣盾。在一个不同的友方随从失去圣盾后，获得圣盾。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L021_G",
+   "golden": "",
+   "normal": "BG37_TW_L021"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲镜像法师",
+   "name_zh": "时空扭曲镜像法师",
+   "tier": 5,
+   "atk": 9,
+   "hp": 9,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 9/9。发动（0）：获取一个随机友方随从的一张原始版复制（时空扭曲随从除外）。",
+   "text_zh": "[1枚时光标记] 9/9。发动（0）：获取一个随机友方随从的一张原始版复制（时空扭曲随从除外）。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L022",
+   "golden": "BG37_TW_L022_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲镜像法师",
+   "name_zh": "时空扭曲镜像法师",
+   "tier": 5,
+   "atk": 18,
+   "hp": 18,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 9/9。发动（0）：获取一个随机友方随从的一张原始版复制（时空扭曲随从除外）。",
+   "text_zh": "[1枚时光标记] 9/9。发动（0）：获取一个随机友方随从的一张原始版复制（时空扭曲随从除外）。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L022_G",
+   "golden": "",
+   "normal": "BG37_TW_L022"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲摇滚堕落者",
+   "name_zh": "时空扭曲摇滚堕落者",
+   "tier": 5,
+   "atk": 10,
+   "hp": 11,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "RUGGED"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 10/11。坚韧。发动（1）：另一个恶魔获得+15生命值和坚韧。",
+   "text_zh": "[2枚时光标记] 10/11。坚韧。发动（1）：另一个恶魔获得+15生命值和坚韧。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L023",
+   "golden": "BG37_TW_L023_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲摇滚堕落者",
+   "name_zh": "时空扭曲摇滚堕落者",
+   "tier": 5,
+   "atk": 20,
+   "hp": 22,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "RUGGED"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 10/11。坚韧。发动（1）：另一个恶魔获得+15生命值和坚韧。",
+   "text_zh": "[2枚时光标记] 10/11。坚韧。发动（1）：另一个恶魔获得+15生命值和坚韧。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L023_G",
+   "golden": "",
+   "normal": "BG37_TW_L023"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲越时坐骑",
+   "name_zh": "时空扭曲越时坐骑",
+   "tier": 5,
+   "atk": 5,
+   "hp": 7,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE",
+    "BATTLECRY",
+    "BACON_RALLY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 5/7。战吼，亡语，进击：获取一张巨龙风暴。",
+   "text_zh": "[2枚时光标记] 5/7。战吼，亡语，进击：获取一张巨龙风暴。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L024",
+   "golden": "BG37_TW_L024_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲越时坐骑",
+   "name_zh": "时空扭曲越时坐骑",
+   "tier": 5,
+   "atk": 10,
+   "hp": 14,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE",
+    "BATTLECRY",
+    "BACON_RALLY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 5/7。战吼，亡语，进击：获取一张巨龙风暴。",
+   "text_zh": "[2枚时光标记] 5/7。战吼，亡语，进击：获取一张巨龙风暴。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L024_G",
+   "golden": "",
+   "normal": "BG37_TW_L024"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲姆诺兹多",
+   "name_zh": "时空扭曲姆诺兹多",
+   "tier": 5,
+   "atk": 7,
+   "hp": 9,
+   "armor": 0,
+   "cost": 3,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[3枚时光标记] 7/9。发动（0）：发现一张来自大型时空扭曲的消耗为（2）的卡牌，",
+   "text_zh": "[3枚时光标记] 7/9。发动（0）：发现一张来自大型时空扭曲的消耗为（2）的卡牌，",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L025",
+   "golden": "BG37_TW_L025_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲姆诺兹多",
+   "name_zh": "时空扭曲姆诺兹多",
+   "tier": 5,
+   "atk": 14,
+   "hp": 18,
+   "armor": 0,
+   "cost": 3,
+   "races": [
+    "DRAGON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[3枚时光标记] 7/9。发动（0）：发现一张来自大型时空扭曲的消耗为（2）的卡牌，",
+   "text_zh": "[3枚时光标记] 7/9。发动（0）：发现一张来自大型时空扭曲的消耗为（2）的卡牌，",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L025_G",
+   "golden": "",
+   "normal": "BG37_TW_L025"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲虚空构造体",
+   "name_zh": "时空扭曲虚空构造体",
+   "tier": 5,
+   "atk": 8,
+   "hp": 8,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "ELEMENTAL",
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 8/8。发动（1）：酒馆中的随从属性值翻倍。",
+   "text_zh": "[2枚时光标记] 8/8。发动（1）：酒馆中的随从属性值翻倍。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L026",
+   "golden": "BG37_TW_L026_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲虚空构造体",
+   "name_zh": "时空扭曲虚空构造体",
+   "tier": 5,
+   "atk": 16,
+   "hp": 16,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "ELEMENTAL",
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 8/8。发动（1）：酒馆中的随从属性值翻倍。",
+   "text_zh": "[2枚时光标记] 8/8。发动（1）：酒馆中的随从属性值翻倍。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L026_G",
+   "golden": "",
+   "normal": "BG37_TW_L026"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲梦魇",
+   "name_zh": "时空扭曲梦魇",
+   "tier": 5,
+   "atk": 8,
+   "hp": 5,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 8/5。亡语：使一个不同的友方亡灵获得“亡语：召唤一个时空扭曲梦魇”。",
+   "text_zh": "[2枚时光标记] 8/5。亡语：使一个不同的友方亡灵获得“亡语：召唤一个时空扭曲梦魇”。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L027",
+   "golden": "BG37_TW_L027_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲梦魇",
+   "name_zh": "时空扭曲梦魇",
+   "tier": 5,
+   "atk": 16,
+   "hp": 10,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 8/5。亡语：使一个不同的友方亡灵获得“亡语：召唤一个时空扭曲梦魇”。",
+   "text_zh": "[2枚时光标记] 8/5。亡语：使一个不同的友方亡灵获得“亡语：召唤一个时空扭曲梦魇”。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L027_G",
+   "golden": "",
+   "normal": "BG37_TW_L027"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲混编战团",
+   "name_zh": "时空扭曲混编战团",
+   "tier": 5,
+   "atk": 5,
+   "hp": 5,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "ALL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 5/5。亡语：使每个类型的各一个友方随从永久获得+2/+2。在你使用没有类型的随从牌后提升此效果。",
+   "text_zh": "[1枚时光标记] 5/5。亡语：使每个类型的各一个友方随从永久获得+2/+2。在你使用没有类型的随从牌后提升此效果。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L028",
+   "golden": "BG37_TW_L028_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲混编战团",
+   "name_zh": "时空扭曲混编战团",
+   "tier": 5,
+   "atk": 10,
+   "hp": 10,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "ALL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 5/5。亡语：使每个类型的各一个友方随从永久获得+2/+2。在你使用没有类型的随从牌后提升此效果。",
+   "text_zh": "[1枚时光标记] 5/5。亡语：使每个类型的各一个友方随从永久获得+2/+2。在你使用没有类型的随从牌后提升此效果。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L028_G",
+   "golden": "",
+   "normal": "BG37_TW_L028"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲复制者",
+   "name_zh": "时空扭曲复制者",
+   "tier": 5,
+   "atk": 12,
+   "hp": 4,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 12/4。亡语：弃掉你最右边的2张牌以召唤一个时空扭曲复制者。",
+   "text_zh": "[1枚时光标记] 12/4。亡语：弃掉你最右边的2张牌以召唤一个时空扭曲复制者。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L029",
+   "golden": "BG37_TW_L029_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲复制者",
+   "name_zh": "时空扭曲复制者",
+   "tier": 5,
+   "atk": 24,
+   "hp": 8,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 12/4。亡语：弃掉你最右边的2张牌以召唤一个时空扭曲复制者。",
+   "text_zh": "[1枚时光标记] 12/4。亡语：弃掉你最右边的2张牌以召唤一个时空扭曲复制者。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L029_G",
+   "golden": "",
+   "normal": "BG37_TW_L029"
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "时空扭曲暴行祭礼",
+   "name_zh": "时空扭曲暴行祭礼",
+   "tier": 5,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记]选择一个随从，获取一张该随从的原始版复制。然后选择并使其获得一项黑暗之赐。",
+   "text_zh": "[1枚时光标记]选择一个随从，获取一张该随从的原始版复制。然后选择并使其获得一项黑暗之赐。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L030",
+   "golden": "BG37_TW_L030_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "时空扭曲暴行祭礼",
+   "name_zh": "时空扭曲暴行祭礼",
+   "tier": 5,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记]选择一个随从，获取一张该随从的原始版复制。然后选择并使其获得一项黑暗之赐。",
+   "text_zh": "[1枚时光标记]选择一个随从，获取一张该随从的原始版复制。然后选择并使其获得一项黑暗之赐。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L030_G",
+   "golden": "",
+   "normal": "BG37_TW_L030"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲刃豹",
+   "name_zh": "时空扭曲刃豹",
+   "tier": 5,
+   "atk": 10,
+   "hp": 6,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 10/6。每当一个友方亡语随从死亡，在本局对战中，你的酒馆法术使随从额外获得+1攻击力。",
+   "text_zh": "[1枚时光标记] 10/6。每当一个友方亡语随从死亡，在本局对战中，你的酒馆法术使随从额外获得+1攻击力。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L031",
+   "golden": "BG37_TW_L031_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲刃豹",
+   "name_zh": "时空扭曲刃豹",
+   "tier": 5,
+   "atk": 20,
+   "hp": 12,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "BEAST"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 10/6。每当一个友方亡语随从死亡，在本局对战中，你的酒馆法术使随从额外获得+1攻击力。",
+   "text_zh": "[1枚时光标记] 10/6。每当一个友方亡语随从死亡，在本局对战中，你的酒馆法术使随从额外获得+1攻击力。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L031_G",
+   "golden": "",
+   "normal": "BG37_TW_L031"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲圣洁庇护机",
+   "name_zh": "时空扭曲圣洁庇护机",
+   "tier": 5,
+   "atk": 7,
+   "hp": 4,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 7/4。在你的回合结束时，施放圣洁庇护。每有一个友方圣盾随从，重复一次。",
+   "text_zh": "[2枚时光标记] 7/4。在你的回合结束时，施放圣洁庇护。每有一个友方圣盾随从，重复一次。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L032",
+   "golden": "BG37_TW_L032_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲圣洁庇护机",
+   "name_zh": "时空扭曲圣洁庇护机",
+   "tier": 5,
+   "atk": 14,
+   "hp": 8,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DIVINE_SHIELD"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 7/4。在你的回合结束时，施放圣洁庇护。每有一个友方圣盾随从，重复一次。",
+   "text_zh": "[2枚时光标记] 7/4。在你的回合结束时，施放圣洁庇护。每有一个友方圣盾随从，重复一次。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L032_G",
+   "golden": "",
+   "normal": "BG37_TW_L032"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲中士",
+   "name_zh": "时空扭曲中士",
+   "tier": 5,
+   "atk": 8,
+   "hp": 5,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 8/5。亡语：使你的其他随从获得+3生命值。（在本随从获得攻击力后永久提升！）",
+   "text_zh": "[1枚时光标记] 8/5。亡语：使你的其他随从获得+3生命值。（在本随从获得攻击力后永久提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L033",
+   "golden": "BG37_TW_L033_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲中士",
+   "name_zh": "时空扭曲中士",
+   "tier": 5,
+   "atk": 16,
+   "hp": 10,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 8/5。亡语：使你的其他随从获得+3生命值。（在本随从获得攻击力后永久提升！）",
+   "text_zh": "[1枚时光标记] 8/5。亡语：使你的其他随从获得+3生命值。（在本随从获得攻击力后永久提升！）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L033_G",
+   "golden": "",
+   "normal": "BG37_TW_L033"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲投喂手",
+   "name_zh": "时空扭曲投喂手",
+   "tier": 5,
+   "atk": 5,
+   "hp": 5,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "MURLOC"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 5/5。战吼：使另一个鱼人变为金色。",
+   "text_zh": "[2枚时光标记] 5/5。战吼：使另一个鱼人变为金色。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L034",
+   "golden": "BG37_TW_L034_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲投喂手",
+   "name_zh": "时空扭曲投喂手",
+   "tier": 5,
+   "atk": 10,
+   "hp": 10,
+   "armor": 0,
+   "cost": 2,
+   "races": [
+    "MURLOC"
+   ],
+   "assoc": [],
+   "keywords": [
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 5/5。战吼：使另一个鱼人变为金色。",
+   "text_zh": "[2枚时光标记] 5/5。战吼：使另一个鱼人变为金色。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L034_G",
+   "golden": "",
+   "normal": "BG37_TW_L034"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲恩佐斯的子嗣",
+   "name_zh": "时空扭曲恩佐斯的子嗣",
+   "tier": 5,
+   "atk": 7,
+   "hp": 7,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 7/7。亡语：使你的神明获得本随从的最大属性值。",
+   "text_zh": "[2枚时光标记] 7/7。亡语：使你的神明获得本随从的最大属性值。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L035",
+   "golden": "BG37_TW_L035_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲恩佐斯的子嗣",
+   "name_zh": "时空扭曲恩佐斯的子嗣",
+   "tier": 5,
+   "atk": 14,
+   "hp": 14,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 7/7。亡语：使你的神明获得本随从的最大属性值。",
+   "text_zh": "[2枚时光标记] 7/7。亡语：使你的神明获得本随从的最大属性值。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L035_G",
+   "golden": "",
+   "normal": "BG37_TW_L035"
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "时空扭曲故事",
+   "name_zh": "时空扭曲故事",
+   "tier": 5,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记]使一个随从获得每种额外关键词。",
+   "text_zh": "[1枚时光标记]使一个随从获得每种额外关键词。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L036",
+   "golden": "BG37_TW_L036_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "时空扭曲故事",
+   "name_zh": "时空扭曲故事",
+   "tier": 5,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记]使一个随从获得每种额外关键词。",
+   "text_zh": "[1枚时光标记]使一个随从获得每种额外关键词。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L036_G",
+   "golden": "",
+   "normal": "BG37_TW_L036"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲甜食狂",
+   "name_zh": "时空扭曲甜食狂",
+   "tier": 5,
+   "atk": 8,
+   "hp": 3,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE",
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 8/3。战吼，亡语：获取一张腐蚀的铸币。",
+   "text_zh": "[1枚时光标记] 8/3。战吼，亡语：获取一张腐蚀的铸币。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L037",
+   "golden": "BG37_TW_L037_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲甜食狂",
+   "name_zh": "时空扭曲甜食狂",
+   "tier": 5,
+   "atk": 16,
+   "hp": 6,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE",
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 8/3。战吼，亡语：获取一张腐蚀的铸币。",
+   "text_zh": "[1枚时光标记] 8/3。战吼，亡语：获取一张腐蚀的铸币。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L037_G",
+   "golden": "",
+   "normal": "BG37_TW_L037"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲恐惧卫士",
+   "name_zh": "时空扭曲恐惧卫士",
+   "tier": 5,
+   "atk": 7,
+   "hp": 8,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 7/8。在你施放一个酒馆法术后，在你的下一次刷新中添加2个恶魔饲料。",
+   "text_zh": "[1枚时光标记] 7/8。在你施放一个酒馆法术后，在你的下一次刷新中添加2个恶魔饲料。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L038",
+   "golden": "BG37_TW_L038_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲恐惧卫士",
+   "name_zh": "时空扭曲恐惧卫士",
+   "tier": 5,
+   "atk": 14,
+   "hp": 16,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "DEMON"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 7/8。在你施放一个酒馆法术后，在你的下一次刷新中添加2个恶魔饲料。",
+   "text_zh": "[1枚时光标记] 7/8。在你施放一个酒馆法术后，在你的下一次刷新中添加2个恶魔饲料。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L038_G",
+   "golden": "",
+   "normal": "BG37_TW_L038"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲雷霆骑士",
+   "name_zh": "时空扭曲雷霆骑士",
+   "tier": 5,
+   "atk": 5,
+   "hp": 5,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE",
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 5/5。战吼，亡语：获取一张号令元素。",
+   "text_zh": "[1枚时光标记] 5/5。战吼，亡语：获取一张号令元素。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L039",
+   "golden": "BG37_TW_L039_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲雷霆骑士",
+   "name_zh": "时空扭曲雷霆骑士",
+   "tier": 5,
+   "atk": 10,
+   "hp": 10,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "ELEMENTAL"
+   ],
+   "assoc": [],
+   "keywords": [
+    "DEATHRATTLE",
+    "BATTLECRY"
+   ],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 5/5。战吼，亡语：获取一张号令元素。",
+   "text_zh": "[1枚时光标记] 5/5。战吼，亡语：获取一张号令元素。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L039_G",
+   "golden": "",
+   "normal": "BG37_TW_L039"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲提克特斯",
+   "name_zh": "时空扭曲提克特斯",
+   "tier": 5,
+   "atk": 6,
+   "hp": 8,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 6/8。发动（2）：发现一个等级3的暗月奖品。",
+   "text_zh": "[1枚时光标记] 6/8。发动（2）：发现一个等级3的暗月奖品。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L040",
+   "golden": "BG37_TW_L040_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲提克特斯",
+   "name_zh": "时空扭曲提克特斯",
+   "tier": 5,
+   "atk": 12,
+   "hp": 16,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 6/8。发动（2）：发现一个等级3的暗月奖品。",
+   "text_zh": "[1枚时光标记] 6/8。发动（2）：发现一个等级3的暗月奖品。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L040_G",
+   "golden": "",
+   "normal": "BG37_TW_L040"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲融合独行团",
+   "name_zh": "时空扭曲融合独行团",
+   "tier": 5,
+   "atk": 6,
+   "hp": 7,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "ALL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 6/7。每当你使用一张牌时，使等级与其相同或更高的友方随从获得+2/+2。",
+   "text_zh": "[1枚时光标记] 6/7。每当你使用一张牌时，使等级与其相同或更高的友方随从获得+2/+2。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L041",
+   "golden": "BG37_TW_L041_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲融合独行团",
+   "name_zh": "时空扭曲融合独行团",
+   "tier": 5,
+   "atk": 12,
+   "hp": 14,
+   "armor": 0,
+   "cost": 1,
+   "races": [
+    "ALL"
+   ],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 6/7。每当你使用一张牌时，使等级与其相同或更高的友方随从获得+2/+2。",
+   "text_zh": "[1枚时光标记] 6/7。每当你使用一张牌时，使等级与其相同或更高的友方随从获得+2/+2。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L041_G",
+   "golden": "",
+   "normal": "BG37_TW_L041"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲虚空祭神师",
+   "name_zh": "时空扭曲虚空祭神师",
+   "tier": 5,
+   "atk": 4,
+   "hp": 8,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/8。在你弃掉一张牌后，获取一张该牌的复制。（每回合限3次。）",
+   "text_zh": "[1枚时光标记] 4/8。在你弃掉一张牌后，获取一张该牌的复制。（每回合限3次。）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L042",
+   "golden": "BG37_TW_L042_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲虚空祭神师",
+   "name_zh": "时空扭曲虚空祭神师",
+   "tier": 5,
+   "atk": 8,
+   "hp": 16,
+   "armor": 0,
+   "cost": 1,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[1枚时光标记] 4/8。在你弃掉一张牌后，获取一张该牌的复制。（每回合限3次。）",
+   "text_zh": "[1枚时光标记] 4/8。在你弃掉一张牌后，获取一张该牌的复制。（每回合限3次。）",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L042_G",
+   "golden": "",
+   "normal": "BG37_TW_L042"
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲瓦洛",
+   "name_zh": "时空扭曲瓦洛",
+   "tier": 5,
+   "atk": 10,
+   "hp": 10,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 10/10。发动（3）：发现一张等级4或以上的具有黑暗之赐的你多数随从的类型的随从牌。",
+   "text_zh": "[2枚时光标记] 10/10。发动（3）：发现一张等级4或以上的具有黑暗之赐的你多数随从的类型的随从牌。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L043",
+   "golden": "BG37_TW_L043_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "minion",
+   "name": "时空扭曲瓦洛",
+   "name_zh": "时空扭曲瓦洛",
+   "tier": 5,
+   "atk": 20,
+   "hp": 20,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记] 10/10。发动（3）：发现一张等级4或以上的具有黑暗之赐的你多数随从的类型的随从牌。",
+   "text_zh": "[2枚时光标记] 10/10。发动（3）：发现一张等级4或以上的具有黑暗之赐的你多数随从的类型的随从牌。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L043_G",
+   "golden": "",
+   "normal": "BG37_TW_L043"
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "时空扭曲智慧之球",
+   "name_zh": "时空扭曲智慧之球",
+   "tier": 5,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记]在本回合中，你的刷新有时为有用的刷新。",
+   "text_zh": "[2枚时光标记]在本回合中，你的刷新有时为有用的刷新。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L044",
+   "golden": "BG37_TW_L044_G",
+   "normal": ""
+  },
+  {
+   "dbf": 0,
+   "kind": "spell",
+   "name": "时空扭曲智慧之球",
+   "name_zh": "时空扭曲智慧之球",
+   "tier": 5,
+   "atk": 0,
+   "hp": 0,
+   "armor": 0,
+   "cost": 2,
+   "races": [],
+   "assoc": [],
+   "keywords": [],
+   "pools": [
+    "timewarp"
+   ],
+   "text": "[2枚时光标记]在本回合中，你的刷新有时为有用的刷新。",
+   "text_zh": "[2枚时光标记]在本回合中，你的刷新有时为有用的刷新。",
+   "unimplemented": false,
+   "pool_tag": 0,
+   "reachable": false,
+   "tw_weight": 100,
+   "id": "BG37_TW_L044_G",
+   "golden": "",
+   "normal": "BG37_TW_L044"
+  }
+ ]
+}

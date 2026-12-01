@@ -259,6 +259,44 @@ impl Ctx<'_> {
             slot.filled = true;
             self.g.players[p].shop.push(slot);
         }
+        self.helpful_refresh(side);
+    }
+
+    /// Timewarped Wisdomball: occasionally replace the fresh Tavern minions with a page of the
+    /// player's most common type (a "helpful" shop).
+    fn helpful_refresh(&mut self, side: Side) {
+        let Some(p) = self.owner[side] else { return };
+        if self.g.players[p].helpful_turn != self.g.turn || !self.g.rng.chance(1, 2) {
+            return;
+        }
+        let board = &self.boards[side];
+        let mut counts: Vec<(Races, usize)> = Races::ALL
+            .iter()
+            .map(|t| (t, board.iter().filter(|m| m.races.intersects(t)).count()))
+            .collect();
+        counts.retain(|x| x.1 > 0);
+        counts.sort_by_key(|x| std::cmp::Reverse(x.1));
+        let Some(&(race, _)) = counts.first() else {
+            return;
+        };
+        let tier = self.g.players[p].tier;
+        let slots = self.shop_minion_slots(side);
+        let mut keep = Vec::new();
+        for slot in std::mem::take(&mut self.g.players[p].shop) {
+            match slot.item {
+                Item::Minion(m) => self.g.pool.return_minion(&m),
+                _ => keep.push(slot),
+            }
+        }
+        self.g.players[p].shop = keep;
+        for _ in 0..slots {
+            if let Some(m) = self.draw_pool_minion(side, 1, tier, race) {
+                let sid = m.eid;
+                let mut slot = ShopSlot::new(sid, Item::Minion(m));
+                slot.filled = true;
+                self.g.players[p].shop.push(slot);
+            }
+        }
     }
 
     /// Room for a card an effect adds to the Tavern. In a full Tavern it takes the place of
@@ -413,6 +451,26 @@ impl Ctx<'_> {
         for s in self.g.players[p].shop.iter_mut() {
             if let Item::Minion(m) = &mut s.item
                 && (race.is_none() || m.races.intersects(race))
+            {
+                m.add_stats_under_tavern_held(atk, hp, held);
+                if record {
+                    m.record(src, crate::state::ModKind::Add, atk, hp);
+                }
+            }
+        }
+    }
+
+    /// Buff every minion currently in the tavern at `max_tier` or below.
+    pub fn buff_tavern_tier(&mut self, side: Side, atk: i32, hp: i32, max_tier: u8) {
+        let Some(p) = self.owner[side] else { return };
+        if atk > 0 || hp > 0 {
+            self.g.players[p].stats.tavern_buffed = true;
+        }
+        let (record, src) = (self.g.cfg.record_log, self.src);
+        let held = self.g.players[p].stats.tavern_trinket_bonus;
+        for s in self.g.players[p].shop.iter_mut() {
+            if let Item::Minion(m) = &mut s.item
+                && m.tier <= max_tier
             {
                 m.add_stats_under_tavern_held(atk, hp, held);
                 if record {
@@ -644,6 +702,8 @@ impl Ctx<'_> {
         let cards: Vec<CardId> = std::iter::once(m.card)
             .chain(m.attached.iter().copied())
             .collect();
+        let printed = db().get(m.normal_card()).kw;
+        self.last_sold = Some((m.atk, m.max_hp, crate::types::Kw(m.kw.0 & !printed.0)));
         for c in cards {
             if let Some(fx) = script(c).and_then(|s| s.on_sell) {
                 let golden = if c == m.card {
@@ -665,6 +725,7 @@ impl Ctx<'_> {
                 self.src = prev_src;
             }
         }
+        self.last_sold = None;
         self.pass_hats(side, m.eid);
         self.emit(Event::Sold {
             side,
@@ -1039,16 +1100,21 @@ impl Ctx<'_> {
             card,
             eid: hid,
         });
+        let extra = (h.spell_atk_bonus, h.spell_hp_bonus);
         let prev = (
             self.cast_src,
             self.cast_from_hand,
             self.cast_card,
             self.cast_hid,
+            self.cast_extra_atk,
+            self.cast_extra_hp,
         );
         self.cast_src = h.src;
         self.cast_hid = hid;
         self.cast_from_hand = true;
         self.cast_card = Some(card);
+        self.cast_extra_atk = extra.0;
+        self.cast_extra_hp = extra.1;
         // Cast times are fixed when the card is played (before this play counts).
         for _ in 0..times {
             self.cast_spell(side, card, data, target, opt);
@@ -1058,13 +1124,15 @@ impl Ctx<'_> {
             self.cast_from_hand,
             self.cast_card,
             self.cast_hid,
+            self.cast_extra_atk,
+            self.cast_extra_hp,
         ) = prev;
     }
 
     /// The options of one press of the Dark Gift button this turn: by place, as
     /// `RulesConfig::dark_gift_slots` lists them - option k is a minion of its place's Tier, of
-    /// your most common type on the board where the place says so (from turn 6 the first, from turn
-    /// 10 the first two; the hand does not count), each minion and each gift different, Gilding
+    /// your most common type on the board where the place says so (the first two from turn 6
+    /// on, the 8-Gold turn; the hand does not count), each minion and each gift different, Gilding
     /// only at the offer's lowest Tier. The places are kept (turn 4 is Tier 2, Tier 2, Tier 3 in
     /// this order). Xavius's Hero Power is a free press of the button (the client's 2/2/3 and 4/5/5
     /// agree).
@@ -1523,6 +1591,23 @@ impl Game {
                     return Some((0, false, Some(totem)));
                 }
                 let mut price = s.price.unwrap_or_else(|| self.minion_price(p));
+                // Timewarped Future Fighter (37.2): Battlecry minions cost (1) less.
+                if db().get(card).mech.has(Mech::BATTLECRY)
+                    && pl
+                        .board
+                        .iter()
+                        .any(|m| m.is_card_id(crate::cardid!("BG37_TW_L015")))
+                {
+                    price = (price - 1).max(0);
+                }
+                // Future Fighter (37.2): the next Battlecry minion costs (1) less.
+                let future_fighter = crate::cardid!("P372_M22");
+                if pl.stats.battlecry_discount > 0
+                    && db().get(card).mech.has(Mech::BATTLECRY)
+                    && used(future_fighter) == 0
+                {
+                    price = (price - 1).max(0);
+                }
                 // Electrode Attractor: Magnetic Mechs cost (2).
                 if m.is(Races::MECH)
                     && m.has(Kw::MAGNETIC)
@@ -1685,7 +1770,15 @@ impl Game {
                 .iter()
                 .find(|x| x.0 == reserve)
                 .map_or(0, |x| x.1);
-        (db().get(card).cost - pl.stats.spell_discount_next - mirage).max(0)
+        // Timewarped Front Desk (37.2): stat-giving Tavern spells cost (1) less while it is on
+        // your board.
+        let front_desk = i32::from(
+            pl.board
+                .iter()
+                .any(|m| m.is_card_id(crate::cardid!("BG37_TW_L007")))
+                && crate::content::grants_stats(card),
+        );
+        (db().get(card).cost - pl.stats.spell_discount_next - mirage - front_desk).max(0)
     }
     pub fn hero_power_price(&self, p: PlayerId, slot: usize) -> Option<i32> {
         let h = self.players[p].powers.get(slot)?;
@@ -1768,6 +1861,10 @@ impl Game {
                 pl.stats.cards_bought += 1;
                 if is_minion {
                     pl.stats.minions_bought += 1;
+                    pl.stats.minions_bought_turn += 1;
+                    if pl.stats.battlecry_discount > 0 && db().get(card).mech.has(Mech::BATTLECRY) {
+                        pl.stats.battlecry_discount -= 1;
+                    }
                 } else if crate::content::is_tavern_spell(card) {
                     pl.stats.spell_discount_next = 0;
                 }
@@ -2842,6 +2939,10 @@ pub(crate) fn tavern_aura(st: &crate::state::PlayerStats, m: &Minion) -> (i32, i
 // from a saturated total would incorrectly discard permanent stats at i32::MAX.
 fn permanent_tavern_aura(st: &crate::state::PlayerStats, m: &Minion) -> (i32, i32) {
     let (mut a, mut h) = (st.tavern_atk, st.tavern_hp);
+    if m.tier <= 3 {
+        a = a.saturating_add(st.tavern_low_atk);
+        h = h.saturating_add(st.tavern_low_hp);
+    }
     if m.races.intersects(Races::ELEMENTAL) {
         a = a.saturating_add(st.tavern_elemental_atk);
         h = h.saturating_add(st.tavern_elemental_hp);

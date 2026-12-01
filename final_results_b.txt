@@ -1,0 +1,20 @@
+37.2 最终测试（2026-12-01）
+lib: 15 passed, 0 failed, 0 ignored
+39 integration targets: 971 passed, 0 failed, 0 ignored
+total: 986 passed, 0 failed, 0 ignored
+mechanics: 501 passed
+tw372_*: 50 passed
+heroes_372: 6 passed
+时空扭曲新增卡: 81 / 81 已实现，unimplemented 0
+时空扭曲调整卡: 23 张数据/文本/脚本/断言已对齐
+实战验收 verify_timewarp_games.py: 100 局 PASS
+  102495 个动作；时空扭曲日志访问 1602 次，覆盖全部存活玩家
+  81/81 新增卡实际抽到；unimplemented 0；新增卡无脚本 0
+  黑赐按钮 0 次；常规饰品回合 0 次；英雄技能/任务发饰品 33 次
+规则开关: dark_gift_uses=0（仅按钮）；trinkets_enabled=false（仅常规回合）
+  黑赐发现类英雄技能仍有效；Denathrius 任务、Marin/Buttons 发饰品仍有效
+rebuild.ps1 + quick_test.py: PASS（release，LTO=false，codegen-units=16；八人 1182 动作，20.0 ms）
+verify_37_2.py: PASS（总卡数 4295，P372 144，金色配对异常 0，未入池 0）
+cargo fmt --check: PASS
+cargo clippy -j 1 -p taverngym --tests -- -D warnings: PASS
+DONE

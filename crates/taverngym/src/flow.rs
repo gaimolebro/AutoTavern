@@ -397,6 +397,7 @@ impl Game {
         pl.stats.tavern_spells_cast_turn = 0;
         pl.stats.cards_played_turn = 0;
         pl.stats.minions_played_turn = 0;
+        pl.stats.minions_bought_turn = 0;
         pl.stats.spellcraft_cast_turn = 0;
         pl.stats.elementals_played_turn = 0;
         pl.stats.battlecries_turn = 0;
@@ -488,12 +489,19 @@ impl Game {
         // Two separate tests: a Greater offer moved onto the Lesser turn (Marin with Ornate
         // Clock) comes that turn too, on top of the Lesser one.
         let greater_due = turn >= greater && !pl.greater_offered;
-        if turn == lesser {
-            self.offer_trinkets(p, CardKind::TrinketLesser);
-        }
-        if greater_due {
-            self.players[p].greater_offered = true;
-            self.offer_trinkets(p, CardKind::TrinketGreater);
+        // `trinkets_enabled=false` turns off only these scheduled turn offers. Explicit grants
+        // (hero powers like Marin / Buttons, quests) call `offer_trinkets` themselves and still
+        // work, as clarified for 37.2.
+        if self.cfg.trinkets_enabled {
+            if turn == lesser {
+                self.log(|| format!("p{p}: scheduled Lesser Trinket offer"));
+                self.offer_trinkets(p, CardKind::TrinketLesser);
+            }
+            if greater_due {
+                self.log(|| format!("p{p}: scheduled Greater Trinket offer"));
+                self.players[p].greater_offered = true;
+                self.offer_trinkets(p, CardKind::TrinketGreater);
+            }
         }
         // The Timewarped Tavern system (off in 36.6.3): everyone visits on the two turns.
         if self.cfg.timewarp_enabled && !self.cfg.experimental_mode {
@@ -535,7 +543,8 @@ impl Game {
     }
 
     /// Offer trinkets of a size as a blocking choice (pick one of 4 and pay; eligibility weights
-    /// unknown).
+    /// unknown). Used by both scheduled turn offers and explicit grants (hero powers, quests);
+    /// `trinkets_enabled` gates only the scheduler.
     pub fn offer_trinkets(&mut self, p: PlayerId, kind: CardKind) {
         // Mysterious Orb: your next Trinket is a Lesser Trinket.
         let kind = if std::mem::take(&mut self.players[p].next_trinket_lesser) {
@@ -779,6 +788,17 @@ impl Game {
             let sindragosa = ctx.player_ref(0).unwrap().has_power("TB_BaconShop_HP_014");
             if sindragosa {
                 ctx.player(0).unwrap().set_frozen(true);
+            }
+            let storm = ctx.player_ref(0).unwrap().stats.dragon_storm;
+            if storm > 0 {
+                for eid in ctx.friendly(0) {
+                    if ctx
+                        .minion(eid)
+                        .is_some_and(|m| m.is(crate::types::Races::DRAGON))
+                    {
+                        ctx.buff(eid, 2 * storm, 2 * storm);
+                    }
+                }
             }
             let mult = ctx.end_of_turn_mult(0);
             ctx.run_player_hook_times(0, |s| s.end_of_turn, mult, "end of turn");
@@ -1206,6 +1226,7 @@ fn expire_temp(m: &mut Minion) {
         }
         m.temp_kw = Kw::NONE;
     }
+    m.temp_dr.clear();
 }
 
 /// Backtracking over the remaining players: the first one is paired with a later one (or,

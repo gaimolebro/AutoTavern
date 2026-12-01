@@ -75,6 +75,8 @@ pub enum TargetSpec {
     AnyNonGolden,
     /// A card in the owner's hand (discard costs).
     Hand,
+    /// A minion card in the owner's hand (hand buffs).
+    HandMinion,
     /// Friendly board minion that has the given hook (Battlecry / Rally / Deathrattle).
     FriendlyHas(Hook),
     /// Friendly or tavern minion of tier <= n (Duplicating Lens).
@@ -487,6 +489,9 @@ fn implemented_uncached(c: CardId) -> bool {
         return true;
     }
     let d = db().get(c);
+    if d.unimplemented {
+        return false;
+    }
     let text = d.text.trim();
     if text.is_empty() {
         return true;

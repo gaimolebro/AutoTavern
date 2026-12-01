@@ -235,6 +235,47 @@ pub fn scripts() -> Vec<(&'static str, Script)> {
                 ..E
             },
         ),
+        // 37.2 回归：雄斑虎。战吼召唤一头 1/1（金色 2/2）雌斑虎。
+        (
+            "BG_CFM_315",
+            Script {
+                battlecry: Some(|c, me, _| {
+                    let pos = c.pos_right_of(me.eid);
+                    c.summon_card(me.side, pos, cid("BG_CFM_315t"), 1);
+                }),
+                ..E
+            },
+        ),
+        (
+            "TB_BaconUps_093",
+            Script {
+                battlecry: Some(|c, me, _| {
+                    let pos = c.pos_right_of(me.eid);
+                    c.summon_card(me.side, pos, cid("TB_BaconUps_093t"), 1);
+                }),
+                ..E
+            },
+        ),
+        // 37.2 调整后的回归：魔刃豹。亡语召唤两只 0/1 带嘲讽的豹宝宝；
+        // 金色改为召唤四只 0/1（官方改动：原为四只 0/2）。
+        (
+            "BG26_800",
+            Script {
+                deathrattle: Some(|c, me| {
+                    c.summon_card(me.side, me.pos, cid("BG26_800t"), 2);
+                }),
+                ..E
+            },
+        ),
+        (
+            "BG26_800_G",
+            Script {
+                deathrattle: Some(|c, me| {
+                    c.summon_card(me.side, me.pos, cid("BG26_800t"), 4);
+                }),
+                ..E
+            },
+        ),
     ]
 }
 

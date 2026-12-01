@@ -136,12 +136,13 @@ fn murcules_buffs_the_leftmost_hand_minion_on_a_kill() {
 
 #[test]
 fn sensei_buffs_adjacent_mechs_at_end_of_turn() {
-    for (id, k) in [(SENSEI, 1), ("BG34_Giant_209_G", 2)] {
+    for id in [SENSEI, "BG34_Giant_209_G"] {
         let mut g = game(705);
         set_board(&mut g, 0, &[ANNOY, id, SCOURFIN, ANNOY]);
         g.apply(0, Action::EndTurn).unwrap();
         let s = stats(&g, 0);
-        assert_eq!(s[0], (6 + 3 * k, 6 + 3 * k));
+        // The golden text is the same: one Repair Job (+4/+8) per adjacent Mech.
+        assert_eq!(s[0], (10, 14));
         // Not a Mech; not adjacent.
         assert_eq!(s[2..], [(7, 7), (6, 6)]);
     }
@@ -232,9 +233,9 @@ fn painter_improves_on_low_tier_cards() {
         );
         g.apply(0, Action::EndTurn).unwrap();
         let s = stats(&g, 0);
-        assert_eq!(s[0], (6 + 6 * k, 6 + 4 * k));
-        assert_eq!(s[2], (7 + 6 * k, 7 + 4 * k));
-        assert_eq!(s[3], (6, 6));
+        assert_eq!(s[0], (6 + 2 * k, 6 + 2 * k));
+        assert_eq!(s[2], (7 + 2 * k, 7 + 2 * k));
+        assert_eq!(s[3], (6 + 2 * k, 6 + 2 * k));
     }
 }
 

@@ -117,6 +117,11 @@ pub struct RulesConfig {
     pub max_effect_depth: u32,
 
     // --- Trinkets (client tips GLUE_TIP_BACON_28/29) ------------------------------------------------
+    /// Whether the Trinket system runs its normal scheduled offers in this patch. Off: no
+    /// Lesser/Greater turn offers. Explicit effects that grant a Trinket -- hero powers such as
+    /// Marin / Buttons and quest rewards -- still work.
+    #[serde(default = "yes")]
+    pub trinkets_enabled: bool,
     pub lesser_trinket_turn: u32,
     pub greater_trinket_turn: u32,
     pub trinket_choices: usize,
@@ -260,6 +265,7 @@ impl Default for RulesConfig {
             damage_cap_until_alive: 4,
             max_combat_attacks: 400,
             max_effect_depth: 64,
+            trinkets_enabled: true,
             lesser_trinket_turn: 6,
             greater_trinket_turn: 9,
             trinket_choices: 4,
@@ -496,7 +502,7 @@ impl RulesConfig {
             3 => [(&[2], false), (&[2], false), (&[2], false)],
             4 => [(&[2], false), (&[2], false), (&[3], false)],
             5 => [(&[3], false), (&[3], false), (&[3], false)],
-            6 => [(&[3], true), (&[4], false), (&[4], false)],
+            6 => [(&[3], true), (&[4], true), (&[4], false)],
             7 => [(&[4], true), (&[4], true), (&[4], false)],
             8 => [(&[4], true), (&[5], true), (&[5], false)],
             9 => [(&[4, 5], true), (&[5], true), (&[6], false)],

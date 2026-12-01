@@ -508,6 +508,9 @@ pub struct Ctx<'g> {
     pub cast_from_hand: bool,
     /// Physical hand card behind this cast, shared by its extra casts.
     pub cast_hid: EntityId,
+    /// M52: extra stats this particular hand spell gives while it resolves.
+    pub cast_extra_atk: i32,
+    pub cast_extra_hp: i32,
     /// Includes the final Timewarp purchase, after its menu has already closed.
     pub timewarp_purchase: [bool; 2],
     physical_spell_uses: Vec<(EntityId, EntityId, bool)>,
@@ -533,6 +536,8 @@ pub struct Ctx<'g> {
     deliver_hid: Option<EntityId>,
     /// Hero damage being resolved that can still be rewound: (side, armor, health) lost.
     pub rewind: Option<(Side, i32, i32)>,
+    /// Stats and extra keywords of the minion sold by the `on_sell` callback in progress.
+    pub last_sold: Option<(i32, i32, crate::types::Kw)>,
     /// A Polarizing Beatboxer echo Magnetization is resolving (no further echoes).
     pub echo_magnetize: bool,
     /// The side that attacks first this combat: it also resolves first at Start of Combat, for
@@ -618,6 +623,8 @@ impl<'g> Ctx<'g> {
             cast_card: None,
             cast_from_hand: false,
             cast_hid: 0,
+            cast_extra_atk: 0,
+            cast_extra_hp: 0,
             timewarp_purchase: [false; 2],
             physical_spell_uses: Vec::new(),
             in_cast: false,
@@ -628,6 +635,7 @@ impl<'g> Ctx<'g> {
             queued: None,
             deliver_hid: None,
             rewind: None,
+            last_sold: None,
             echo_magnetize: false,
             magnet_play: false,
             shop_fixup: None,
@@ -874,6 +882,7 @@ impl<'g> Ctx<'g> {
             if !self.combat {
                 self.g.pool.return_minion(&m);
             }
+            self.emit(Event::SummonOverflow { side, card: m.card });
             return None;
         }
         let pos = pos.min(self.boards[side].len());
@@ -912,6 +921,12 @@ impl<'g> Ctx<'g> {
             n == mishmash || n == amalgam
         };
         self.boards[side].insert(pos, m);
+        if db().normal_of(self.boards[side][pos].card) == crate::cardid!("BG_TTN_401") {
+            // Count the summon for every Ancestral Automaton's "other Automatons" bonus, and
+            // mark this instance as summoned so it doesn't count itself.
+            self.boards[side][pos].counter += 1;
+            self.bump_player_stat(side, |st| st.automata_summed += 1);
+        }
         crate::content::check_total_attack(self, side);
         if watched {
             if let Some(Some(seen)) = self.mishmash_seen(side) {
@@ -955,6 +970,7 @@ impl<'g> Ctx<'g> {
             let mut out = vec![];
             for i in 0..n {
                 if ctx.board_full(side) {
+                    ctx.emit(Event::SummonOverflow { side, card });
                     break;
                 }
                 let m = ctx.new_minion(side, card);
@@ -1599,11 +1615,15 @@ impl<'g> Ctx<'g> {
     }
 
     pub fn give_kw(&mut self, eid: EntityId, k: Kw) {
+        let missing = self.find_any(eid).map_or(k, |m| Kw(k.0 & !m.kw.0));
         if let Some(m) = self.find_any_mut(eid) {
             m.give(k);
         }
         if self.combat {
             self.keep_combat_gain(eid, 0, 0, k);
+        }
+        if missing.0 != 0 {
+            self.note_keyword_gained(eid, missing);
         }
     }
 
@@ -1630,12 +1650,40 @@ impl<'g> Ctx<'g> {
     /// does not have yet are temporary; what it has for good stays for good, and what it
     /// had until next turn still ends then.
     pub fn give_kw_temp(&mut self, eid: EntityId, k: Kw) {
+        let missing = self.find_any(eid).map_or(k, |m| Kw(k.0 & !m.kw.0));
         if let Some(m) = self.find_any_mut(eid) {
-            let temp = Kw(m.temp_kw.0 | (k.0 & !m.kw.0));
+            let temp = Kw(m.temp_kw.0 | missing.0);
             let bonus = m.bonus_kw;
             m.give(k);
             m.bonus_kw = bonus;
             m.temp_kw = temp;
+        }
+        if missing.0 != 0 {
+            self.note_keyword_gained(eid, missing);
+        }
+    }
+
+    /// Tell listeners which side `eid` belongs to (board, hand, Tavern or ghost).
+    pub fn side_of_eid(&self, eid: EntityId) -> Option<Side> {
+        if eid == 0 {
+            return None;
+        }
+        if let Some((s, _)) = self.locate(eid) {
+            return Some(s);
+        }
+        for s in 0..2 {
+            let Some(p) = self.owner[s] else { continue };
+            let pl = &self.g.players[p];
+            if pl.hand.iter().any(|h| h.hid == eid) || pl.shop.iter().any(|x| x.sid == eid) {
+                return Some(s);
+            }
+        }
+        None
+    }
+
+    fn note_keyword_gained(&mut self, eid: EntityId, k: Kw) {
+        if let Some(side) = self.side_of_eid(eid) {
+            self.emit(Event::KeywordGained { side, eid, kw: k });
         }
     }
 
@@ -1779,7 +1827,11 @@ impl<'g> Ctx<'g> {
             m.shield_hits = m.shield_hits.saturating_sub(1);
             if m.shield_hits == 0 {
                 m.remove(Kw::DIVINE_SHIELD);
-                self.emit(Event::ShieldLost { side, eid: target });
+                self.emit(Event::ShieldLost {
+                    side,
+                    eid: target,
+                    amount,
+                });
             }
             return 0;
         }
@@ -1807,6 +1859,17 @@ impl<'g> Ctx<'g> {
             source,
         });
         amount
+    }
+
+    /// Damage dealt by an attack (the attacker's swing, its Cleave splash, and the
+    /// defender's counterattack). 坚韧 halves what the target takes, rounded up; spell
+    /// damage and Deathrattle pings still go through `damage` untouched.
+    pub fn damage_from_attack(&mut self, source: EntityId, target: EntityId, amount: i32) -> i32 {
+        let amount = match self.minion(target) {
+            Some(m) if m.has(Kw::RUGGED) && amount > 0 => (amount + 1) / 2,
+            _ => amount,
+        };
+        self.damage(source, target, amount)
     }
 
     pub fn destroy(&mut self, eid: EntityId) {
@@ -1912,6 +1975,7 @@ impl<'g> Ctx<'g> {
             std::iter::once(m.card)
                 .chain(m.attached.iter().copied())
                 .chain(m.gained_dr.iter().copied())
+                .chain(m.temp_dr.iter().copied())
         };
         if !cards().any(|c| script(c).is_some_and(|s| s.deathrattle.is_some())) {
             return;
@@ -1988,6 +2052,7 @@ impl<'g> Ctx<'g> {
                 std::iter::once(m.card)
                     .chain(m.attached.iter().copied())
                     .chain(m.gained_dr.iter().copied())
+                    .chain(m.temp_dr.iter().copied())
                     .any(|card| db().normal_of(card) == radio)
             });
             // The first attacker's side resolves first.
@@ -2039,6 +2104,7 @@ impl<'g> Ctx<'g> {
                     deathrattle_cards: std::iter::once(m.card)
                         .chain(m.attached.iter().copied())
                         .chain(m.gained_dr.iter().copied())
+                        .chain(m.temp_dr.iter().copied())
                         .filter(|&card| script(card).is_some_and(|s| s.deathrattle.is_some()))
                         .collect(),
                     races: m.races,
@@ -3040,6 +3106,7 @@ impl<'g> Ctx<'g> {
         let absorbed = amount.min(p.armor);
         p.armor -= absorbed;
         p.health -= amount - absorbed;
+        p.stats.hero_damage_taken = p.stats.hero_damage_taken.saturating_add(amount);
         if !combat {
             p.stats.damage_taken_outside_combat += amount;
         }
@@ -3073,6 +3140,7 @@ impl<'g> Ctx<'g> {
         if let Some(p) = self.player(side) {
             p.armor += armor;
             p.health += health;
+            p.stats.hero_damage_taken = p.stats.hero_damage_taken.saturating_sub(armor + health);
         }
         self.bump_player_stat(side, |_| {});
         true
@@ -3168,6 +3236,7 @@ impl<'g> Ctx<'g> {
             },
         };
         let name = &db().get(item.card()).name;
+        let piggy = db().get(db().normal_of(item.card())).id == "BG37_TW_S024";
         self.g.log(|| format!("p{p} gets {name}"));
         self.g.players[p].hand.push(HandCard {
             hid,
@@ -3181,6 +3250,9 @@ impl<'g> Ctx<'g> {
             combined: false,
             held: false,
             held_gold: 0,
+            spell_atk_bonus: 0,
+            spell_hp_bonus: 0,
+            upgrade: i32::from(piggy) * 2,
         });
         self.emit(Event::CardAdded { side, hid });
         if !self.combat {
@@ -3695,6 +3767,7 @@ impl<'g> Ctx<'g> {
         } else {
             (0, 0)
         };
+        let (ea, eh) = (ea + self.cast_extra_atk, eh + self.cast_extra_hp);
         self.buff(target, atk.saturating_add(ea), hp.saturating_add(eh));
     }
 
@@ -3717,11 +3790,11 @@ impl<'g> Ctx<'g> {
             )
         });
         for m in self.boards[side].iter().filter(|m| m.alive()) {
-            // Timewarped Lubber: your Tavern spells give an extra +1/+1 (+2/+2).
+            // Timewarped Lubber: your Tavern spells give an extra +2/+2 (+4/+4).
             if db().normal_of(m.card) == lubber {
                 let g = if m.golden { 2 } else { 1 };
-                a = a.saturating_add(g);
-                h = h.saturating_add(g);
+                a = a.saturating_add(2 * g);
+                h = h.saturating_add(2 * g);
             }
             if db().normal_of(m.card) == gozz {
                 let g = if m.golden { 2 } else { 1 };
@@ -4287,6 +4360,18 @@ impl<'g> Ctx<'g> {
                 .map(|m| m.eid)
                 .collect(),
             TargetSpec::Tavern => self.tavern_minions(side),
+            TargetSpec::HandMinion => self.owner[side]
+                .map(|p| {
+                    self.g.players[p]
+                        .hand
+                        .iter()
+                        .filter_map(|h| match &h.item {
+                            Item::Minion(_) if h.locked == 0 => Some(h.hid),
+                            _ => None,
+                        })
+                        .collect()
+                })
+                .unwrap_or_default(),
             TargetSpec::TavernCard => self
                 .player_ref(side)
                 .map(|p| {
@@ -5012,8 +5097,29 @@ fn bonus_of(
         atk += st.undead_atk as i64;
         hp += st.undead_hp as i64;
     }
+    if m.races.intersects(Races::BEAST) {
+        atk += st.beast_atk as i64;
+        hp += st.beast_hp as i64;
+    }
     let normal = db().normal_of(m.card);
     let g: i64 = if m.golden { 2 } else { 1 };
+    if normal == crate::cardid!("BG37_TW_S014") {
+        // 时空扭曲公爵：本局每弃掉一张牌，无论在哪都 +4/+4（金色 +8/+8）。
+        let k = 4 * g * (st.cards_discarded as i64);
+        atk += k;
+        hp += k;
+    }
+    if normal == crate::cardid!("P372_M40") {
+        // 痛苦汇集者：本局英雄每受到过一点伤害，无论在哪都 +1/+2。
+        atk += st.hero_damage_taken as i64;
+        hp += 2 * st.hero_damage_taken as i64;
+    }
+    if normal == crate::cardid!("BG_TTN_401") {
+        // 星元自动机：每个“其他”本局已召唤的星元自动机 +3/+2（金色翻倍）。
+        let other = (st.automata_summed - m.counter).max(0) as i64;
+        atk += 3 * g * other;
+        hp += 2 * g * other;
+    }
     if normal == crate::cardid!("BG36_372") && health <= 15 {
         atk += 30 * g;
         hp += 30 * g;

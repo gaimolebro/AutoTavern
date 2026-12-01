@@ -16,7 +16,9 @@ mod beasts;
 mod buddies_a;
 mod buddies_b;
 mod buddies_c;
-pub use buddies_c::{makeshift_marked, makeshift_resynced, on_stat_gain, on_temp_stat_gain};
+pub use buddies_c::{
+    grants_stats, makeshift_marked, makeshift_resynced, on_stat_gain, on_temp_stat_gain,
+};
 mod darkmoon;
 mod demons;
 mod demons_p1;
@@ -43,9 +45,19 @@ mod murlocs;
 mod murlocs_p1;
 mod naga;
 mod neutral;
+mod p372_b_minions;
+mod p372_globals;
+mod p372_gods;
+mod p372_hand;
+mod p372_minions;
+mod p372_missions;
+mod p372_shop_combat;
+mod p372_spells;
+mod patch_37_2;
 mod pirates;
 mod pirates_p1;
 mod quests;
+mod returning_37_2;
 mod secrets;
 pub mod starcraft;
 mod trinkets_3702;
@@ -57,6 +69,7 @@ mod trinkets_p5;
 mod trinkets_p6;
 mod trinkets_p7;
 mod trinkets_p8;
+mod tw372_new;
 mod yogg;
 pub use heroes_eco::hero_power_removed;
 pub use quests::{
@@ -186,6 +199,17 @@ pub fn all_scripts() -> Vec<(&'static str, Script)> {
     v.extend(buddies_c::scripts());
     v.extend(spells::scripts());
     v.extend(spells_p2::scripts());
+    v.extend(patch_37_2::scripts());
+    v.extend(p372_minions::scripts());
+    v.extend(p372_b_minions::scripts());
+    v.extend(p372_missions::scripts());
+    v.extend(p372_globals::scripts());
+    v.extend(p372_gods::scripts());
+    v.extend(p372_hand::scripts());
+    v.extend(p372_shop_combat::scripts());
+    v.extend(p372_spells::scripts());
+    v.extend(returning_37_2::scripts());
+    v.extend(tw372_new::scripts());
     v.extend(heroes::scripts());
     v.extend(heroes_eco::scripts());
     v.extend(heroes_active::scripts());
@@ -337,6 +361,8 @@ pub fn on_discard(c: &mut Ctx, side: Side, card: CardId) {
         }
         // Corrupted Coin: increase max Gold by 2.
         "BG36_303" => c.add_max_gold(side, 2),
+        // Growing Ooze: buff the board and the Deity, then improve future copies.
+        "P372_M38t" => p372_minions::growing_ooze_discarded(c, side),
         _ => {}
     }
 }
@@ -415,7 +441,11 @@ pub fn hand_start_of_turn(c: &mut Ctx, side: Side) {
         .hand
         .iter()
         .filter(|h| h.locked == 0)
-        .filter_map(|h| h.item.as_minion().map(|m| (h.hid, m.card, m.golden)))
+        .map(|h| match &h.item {
+            Item::Minion(m) => (h.hid, m.card, m.golden),
+            // Tavern spells can improve in hand too (Timewarped Piggy Bank).
+            _ => (h.hid, h.item.card(), false),
+        })
         .filter(|(_, card, _)| {
             script(*card)
                 .is_some_and(|s| s.has_flag(flag::TURN_IN_HAND) && s.start_of_turn.is_some())
@@ -730,6 +760,19 @@ pub fn release_ready_held(c: &mut Ctx, side: Side, spent: i32) {
     }
 }
 
+/// 伊特努丝（BG37_HERO_100）：在大型时空扭曲里买的牌，要等本局累计花掉 45 枚铸币才能用。
+/// `held_gold` 收的是「还差多少」：之后每次花铸币都会由 `release_ready_held` 扣减，
+/// 扣到 0 就解锁。其余英雄买到的牌直接可用。
+pub fn hold_for_hero(c: &mut Ctx, side: Side, hid: EntityId) {
+    const GOAL: i32 = 45;
+    let Some(p) = c.player(side) else { return };
+    if p.hero != Some(cid("BG37_HERO_100")) {
+        return;
+    }
+    let remaining = (GOAL - p.stats.gold_spent_total).max(1);
+    hold_in_hand(c, side, hid, remaining);
+}
+
 /// Let go of the held hand card `card`: it can be played, and take part in a triple, from
 /// now on. When no such card is held (it never reached the hand) the card is given now
 /// instead.
@@ -847,6 +890,22 @@ pub fn after_discover(
         }
     };
     match db().get(db().normal_of(source)).id.as_str() {
+        // Clunker Junker: the chosen Mech gets the Discovered Mech Magnetized to it.
+        "BG29_503" => {
+            let target = take_transform_target(c, side, source);
+            // The pick is consumed, not kept in hand.
+            let picked = last(c).and_then(|h| {
+                let pl = c.player(side)?;
+                let i = pl.hand.iter().position(|x| x.hid == h)?;
+                Some(pl.hand.remove(i).item)
+            });
+            if let Some(Item::Minion(m)) = picked {
+                match target {
+                    Some(t) => crate::recruit::magnetize_onto(c, side, t, m),
+                    None => c.g.pool.return_minion(&m),
+                }
+            }
+        }
         // Imposing Percussionist: deal damage to your hero equal to its Tier (the minion
         // deals it: Jaraxxus counts it).
         "BG26_525" => {

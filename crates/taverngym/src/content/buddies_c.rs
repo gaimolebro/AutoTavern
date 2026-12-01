@@ -269,6 +269,10 @@ const STAT_SPELLS: [&str; 29] = [
     "EBG_Spell_032",
 ];
 
+pub fn grants_stats(card: crate::cards::CardId) -> bool {
+    STAT_SPELLS.contains(&db().get(card).id.as_str())
+}
+
 pub fn scripts() -> Vec<(&'static str, Script)> {
     vec![
         // Titanic Guardian / Sinestra: `on_stat_gain`.

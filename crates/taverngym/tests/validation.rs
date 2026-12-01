@@ -200,12 +200,7 @@ fn t20_yshaarj_lobby_bans() {
 /// Temporarily banned objects are in no pool.
 #[test]
 fn t21_temporary_bans_are_in_no_pool() {
-    for id in [
-        "BG34_Giant_585",
-        "BG34_Giant_585_G",
-        "BGS_121",
-        "BG32_MagicItem_300",
-    ] {
+    for id in ["BG34_Giant_585", "BG34_Giant_585_G", "BG32_MagicItem_300"] {
         let p = db().get(cid(id)).pools;
         assert!(!p.minion && !p.tier7 && !p.trinket && !p.timewarp, "{id}");
     }
